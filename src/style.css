@@ -214,3 +214,71 @@ dd { margin-left: 12px }
   .card { padding: 18px }
   footer { font-size: 12px }
 }
+
+/* 数据共建 */
+.contribute-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 22px; align-items: start }
+.intake { overflow: hidden }
+.intake-head { display: flex; gap: 14px; align-items: flex-start; padding: 24px 28px 4px }
+.intake-head h2 { font-size: 20px }
+.intake-head p, .intake-guide p { margin-top: 6px; color: var(--muted); line-height: 1.75 }
+.intake-icon { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; color: var(--blue); background: #edf4ff; flex: none }
+.intake-form { display: grid; gap: 17px; padding: 20px 28px 28px }
+.intake-form label { display: grid; gap: 7px; color: #334761; font-weight: 600 }
+.intake-form label > small { margin-top: -3px; font-weight: 400; color: var(--muted) }
+.intake-form input:not([type=checkbox]), .intake-form select, .intake-form textarea { width: 100%; margin: 0; height: auto; flex: none; border: 1px solid #dbe3ef; border-radius: 8px; background: white; padding: 10px 12px; outline: none; font-size: 14px; color: #203352; box-shadow: none }
+.intake-form textarea { resize: vertical; min-height: 82px; line-height: 1.7; font: inherit }
+.intake-form input:focus, .intake-form select:focus, .intake-form textarea:focus { border-color: #7da4ff; box-shadow: 0 0 0 3px #dbe8ff }
+.intake-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px }
+.url-row { display: flex; gap: 9px }
+.url-row input { flex: 1; min-width: 0 }
+.url-row button { height: 42px; padding: 0 14px; border: 1px solid #bed0fa; border-radius: 8px; background: #f3f7ff; color: var(--blue); white-space: nowrap; font-weight: 600 }
+.url-row button:disabled { opacity: .65; cursor: wait }
+.intake-form .confirm { display: flex; flex-direction: row; align-items: center; gap: 9px; padding: 13px 14px; border-radius: 9px; background: #f6f9fd; font-weight: 500; cursor: pointer }
+.confirm input { position: absolute; opacity: 0; pointer-events: none }
+.confirm > span { display: grid; place-items: center; width: 19px; height: 19px; border: 1px solid #b8c6dc; border-radius: 5px; background: white; color: transparent; flex: none }
+.confirm input:checked + span { color: white; border-color: var(--blue); background: var(--blue) }
+.confirm input:focus-visible + span { outline: 3px solid #6898ff; outline-offset: 2px }
+.intake-message { min-height: 40px; margin-top: -5px !important; padding: 10px 12px; border-radius: 8px; background: #f5f8fd; color: #566b87; font-size: 13px; line-height: 1.65 }
+.intake-actions { display: flex; gap: 11px; flex-wrap: wrap }
+.intake-actions .primary { height: 43px; padding: 0 21px; gap: 8px; font-size: 14px; cursor: pointer }
+.intake-actions .copy { height: 43px; padding: 0 17px; border: 1px solid #d7e0ee; border-radius: 8px; color: #40536d; background: white; gap: 8px; font-weight: 550 }
+.intake-guide { display: grid; gap: 17px }
+.intake-guide .panel { padding: 21px }
+.intake-guide h2 { font-size: 16px; margin-bottom: 12px }
+.intake-guide ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 15px; counter-reset: guide }
+.intake-guide li { display: grid; gap: 4px; counter-increment: guide; padding-left: 32px; position: relative }
+.intake-guide li::before { content: counter(guide); position: absolute; left: 0; top: 1px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; color: var(--blue); background: #eaf2ff; font-size: 12px; font-weight: 700 }
+.intake-guide li span { color: var(--muted); font-size: 13px; line-height: 1.7 }
+.intake-guide code { color: #2454b8; background: #edf3ff; padding: 1px 5px; border-radius: 4px; font-size: 12px }
+.intake-guide > .panel > a { color: var(--blue); font-weight: 600 }
+.intake-guide .privacy { border-left: 3px solid #7ea5ff }
+.spin { animation: spin 1s linear infinite }
+@keyframes spin { to { transform: rotate(360deg) } }
+
+/* 省市两级选择 */
+.city-trigger { height: 35px; padding: 0 11px; border: 1px solid #cfdbf0; border-radius: 7px; color: #2459c8; background: #f3f7ff; font-weight: 600; gap: 5px; white-space: nowrap }
+.city-trigger:hover { border-color: #8fadfa; color: var(--blue) }
+.region-hint { margin-top: 4px }
+.city-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px }
+.city-grid button { min-height: 68px; padding: 10px 8px; display: grid; justify-items: center; align-content: center; gap: 4px; border: 1px solid #dde6f3; border-radius: 10px; background: #f8faff; color: #30445f }
+.city-grid button:hover { border-color: #90affa; background: #eef4ff; color: var(--blue) }
+.city-grid button[aria-pressed=true] { border-color: var(--blue); background: var(--blue); color: white }
+.city-grid button b { font-size: 15px }
+.city-grid button small { color: inherit; opacity: .68; font-size: 11px }
+
+/* 单条资讯分享 */
+.share-notice { padding: 7px 12px; border-radius: 8px; background: #edf4ff; color: var(--blue) !important; font-weight: 600; white-space: nowrap; transition: background .18s ease, color .18s ease }
+.share-notice:hover { background: #dfeaff; color: #154bd7 !important }
+.share-notice.done { background: #e5f8f0; color: #087a59 !important }
+@media (max-width: 940px) {
+  .contribute-layout { grid-template-columns: 1fr }
+  .intake-guide { grid-template-columns: repeat(3, 1fr) }
+}
+@media (max-width: 740px) {
+  .intake-guide { grid-template-columns: 1fr }
+  .intake-head, .intake-form { padding-inline: 16px }
+  .intake-pair { grid-template-columns: 1fr }
+  .url-row { align-items: stretch }
+  .url-row button { padding-inline: 10px }
+  .city-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
