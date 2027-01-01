@@ -1,0 +1,75 @@
+name: 新增推免公告
+description: 从高校、研究所或实验室的官方原始页面补录一条推免相关公告
+title: "[推免公告] "
+labels:
+  - data-submission
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先在浏览器中打开官方原文并核对信息。提交后由维护者审核，手动添加 `data-approved` 标签才会写入数据。
+  - type: input
+    id: unit
+    attributes:
+      label: 单位标识
+      description: 如 org_pku、org_thu、sysucs、pkcs；可在站点“院校机构”或 `npm run update -- --units 关键词` 查询
+      placeholder: org_pku
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: 公告标题
+      placeholder: 复制官方原文标题
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 官方原文链接
+      placeholder: https://…edu.cn/…
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 公告类型
+      options:
+        - 夏令营
+        - 预推免
+        - 冬令营
+        - 推免招生
+        - 科研训练
+    validations:
+      required: true
+  - type: input
+    id: published
+    attributes:
+      label: 发布日期
+      description: 北京时间，格式 YYYY-MM-DD
+      placeholder: "2027-01-01"
+    validations:
+      required: true
+  - type: input
+    id: start
+    attributes:
+      label: 报名开始（选填）
+      placeholder: "2027-01-01 或 2027-01-01T09:00"
+  - type: input
+    id: deadline
+    attributes:
+      label: 截止时间（选填）
+      placeholder: "2027-01-10 或 2027-01-10T18:00"
+  - type: textarea
+    id: summary
+    attributes:
+      label: 摘要（选填）
+      description: 仅概括原文要点，不替代官方通知
+      placeholder: 面向对象、活动安排或材料要求摘要
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 核对声明
+      options:
+        - label: 我已打开官方原始页面并核对所填信息
+          required: true

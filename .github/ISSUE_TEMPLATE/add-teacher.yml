@@ -1,0 +1,58 @@
+name: 新增教师资料
+description: 补录高校、研究所或实验室公开的导师与研究人员资料
+title: "[教师资料] "
+labels:
+  - data-submission
+body:
+  - type: markdown
+    attributes:
+      value: |
+        仅提交官方公开的学术资料。请勿填写邮箱、电话、住址等个人联系方式。提交后由维护者审核并添加 `data-approved` 标签。
+  - type: input
+    id: unit
+    attributes:
+      label: 单位标识
+      description: 如 org_pku、ict、sklp、cs 对应的院系标识；可在站点“院校机构”查询
+      placeholder: pkcs
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 教师姓名
+      placeholder: 官方公开姓名
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: 教师职称
+      placeholder: 教授、副教授、研究员等
+    validations:
+      required: true
+  - type: textarea
+    id: research
+    attributes:
+      label: 研究方向
+      placeholder: 仅填写公开的研究领域
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 师资主页链接
+      placeholder: https://…edu.cn/…
+    validations:
+      required: true
+  - type: input
+    id: department
+    attributes:
+      label: 所属院系（选填）
+      placeholder: 计算机学院
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 核对声明
+      options:
+        - label: 我已打开官方原始页面并核对所填信息
+          required: true

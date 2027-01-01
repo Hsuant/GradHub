@@ -1,0 +1,37 @@
+name: 补充机构资料
+description: 补充单位简介或官方招生栏目，供后续自动采集
+title: "[机构资料] "
+labels:
+  - data-submission
+body:
+  - type: input
+    id: unit
+    attributes:
+      label: 单位标识
+      placeholder: org_pku
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 资料类型
+      options:
+        - 机构简介
+        - 官方招生栏目
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: 内容或链接
+      description: “机构简介”填写简介正文；“官方招生栏目”填写栏目 HTTPS 链接
+      placeholder: 页面内容或 https://…edu.cn/…
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 核对声明
+      options:
+        - label: 我已打开官方原始页面并核对所填信息
+          required: true

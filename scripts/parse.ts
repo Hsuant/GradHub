@@ -184,4 +184,57 @@ export function readIntro($: CheerioAPI) {
   return sentence.length > 72 ? sentence.slice(0, 72) + '…' : sentence + '。'
 }
 
+function calendarDate(year: string, month: string, day: string, today?: string) {
+  const date = [year, month.padStart(2, '0'), day.padStart(2, '0')].join('-')
+  const iso = Date.parse(date)
+  if (!Number.isFinite(iso) || new Date(iso).toISOString().slice(0, 10) !== date) return
+  if (today && date > today) return
+  return date
+}
+
+function firstDate(raw: string, today?: string) {
+  const match = raw.match(/(20\d{2})\s*[-/.年]\s*(\d{1,2})\s*[-/.月]\s*(\d{1,2})/)
+  return match ? calendarDate(match[1], match[2], match[3], today) : undefined
+}
+
+export interface OriginalDraft {
+  title: string
+  published?: string
+  deadline?: string
+  category?: Category
+}
+
+function originalTitle($: CheerioAPI) {
+  const meta = (selectors: string) => $(selectors).first().attr('content')?.trim() || ''
+  const clean = (value: string) => compact(value).slice(0, 180)
+  const siteSuffix = /\s*[-_|—–]\s*[^-_|—–]*(?:大学|学院|研究所|研究院|实验室|中心|学部|学校|新闻网|招生网|研究生院|天文系)\s*$/
+  const pageTitle = clean($('title').first().text()).replace(siteSuffix, '')
+  const heading = clean($('h1').first().text())
+  const generic = /^(?:首页|正文|详情|通知|通知公告|公告|新闻|新闻动态|招生信息|招生动态|研究生招生)$/
+  return clean(meta('meta[name="ArticleTitle"],meta[name="articleTitle"]')) ||
+    clean(meta('meta[property="og:title"],meta[name="twitter:title"]')).replace(siteSuffix, '') ||
+    (heading && !generic.test(heading) ? heading : pageTitle || heading)
+}
+
+/**
+ * 从人工提供的官方原文提取可编辑草稿。结果只作预填，正式写入前仍由
+ * mergeManual 核对单位、官方域名和日期关系，并由提交者确认原文。
+ */
+export function originalDraft($: CheerioAPI, today: string): OriginalDraft {
+  const meta = (selectors: string) => $(selectors).first().attr('content')?.trim() || ''
+  const title = originalTitle($)
+  const dated = [
+    meta('meta[name="PubDate"],meta[name="publishdate"],meta[name="publish_date"],meta[property="article:published_time"],meta[name="article:published_time"],meta[itemprop="datePublished"]'),
+    $('time[datetime]').first().attr('datetime') || '',
+  ].map(raw => firstDate(raw, today)).find(Boolean)
+  const text = compact($('body').text())
+  const published = dated || firstDate(
+    text.slice(0, 4000).match(/(?:发布时间|发布日期|发布于|成文日期|日期)\s*[:：]?\s*(20\d{2}\s*[-/.年]\s*\d{1,2}\s*[-/.月]\s*\d{1,2})/)?.[1] || '',
+    today,
+  )
+  const deadline = published ? readDeadline(title + '\n' + text, published) : undefined
+  const category = classify(title)
+  return { title, ...(published ? { published } : {}), ...(deadline ? { deadline } : {}), ...(category ? { category } : {}) }
+}
+
 export const parseHtml = (html: string) => load(html)
