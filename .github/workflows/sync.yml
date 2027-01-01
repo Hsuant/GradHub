@@ -1,4 +1,4 @@
-name: 更新官网数据
+name: Update Data
 on:
   schedule:
     - cron: '17 0 * * *'
