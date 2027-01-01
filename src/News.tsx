@@ -2,7 +2,8 @@ import { useState } from 'react'
 import { ArrowDownWideNarrow, Building2, CalendarClock, CalendarDays, ChevronRight, Clock3, Flame, MapPin, Trophy } from 'lucide-react'
 import { categories, schoolIds, schools, units, type Notice } from './domain/catalog'
 import { daysLeft, matches, status } from './domain/platform'
-import { Empty, Favorite, More, platform, Seal, Select, type Navigate, type Open, type Saved } from './shared'
+import { Empty, Favorite, More, platform, RegionFilter, Seal, Select, type Navigate, type Open, type Saved } from './shared'
+import { provinceOf } from './domain/regions'
 
 export function Tag({ item }: { item: Notice }) {
   return <span className={'tag cat' + categories.indexOf(item.category)}>{item.category}</span>
@@ -45,6 +46,7 @@ export function News({ query, favorites, saved, open, now, go }: {
   query: string; favorites: boolean; saved: Saved; open: Open; now: string; go: Navigate
 }) {
   const [tab, setTab] = useState('全部')
+  const [province, setProvince] = useState('')
   const [city, setCity] = useState('')
   const [school, setSchool] = useState('')
   const [phase, setPhase] = useState('')
@@ -55,7 +57,7 @@ export function News({ query, favorites, saved, open, now, go }: {
   const rows = platform.notices.filter(n => {
     const org = schools[units[n.unit].school]
     return (!favorites || (saved.urls.includes(n.url) || n.relatedUrls?.some(u => saved.urls.includes(u)))) && (tab === '全部' || n.category === tab)
-      && (!city || city === org.city) && (!school || school === org.name)
+      && (!province || province === provinceOf(org.city)) && (!city || city === org.city) && (!school || school === org.name)
       && (!phase || status(n, now) === phase) && matches(n.unit, query, n.title, n.category, n.summary || '')
   })
   if (sort) {
@@ -68,8 +70,8 @@ export function News({ query, favorites, saved, open, now, go }: {
         {['全部', ...categories].map(c => <button key={c} aria-pressed={tab === c} onClick={() => setTab(c)}>{c}</button>)}
       </div>
       <div className="filters">
-        <Select label="全部地区" value={city} options={[...new Set(available.map(s => s.city))]} change={v => { setCity(v); setSchool('') }}/>
-        <Select label="全部院校" value={school} options={available.filter(s => !city || s.city === city).map(s => s.name)} change={setSchool}/>
+        <RegionFilter province={province} city={city} cities={[...new Set(available.map(s => s.city))]} change={(p, c) => { setProvince(p); setCity(c); setSchool('') }}/>
+        <Select label="全部院校" value={school} options={available.filter(s => (!province || provinceOf(s.city) === province) && (!city || s.city === city)).map(s => s.name)} change={setSchool}/>
         <Select label="报名状态" value={phase} options={['报名中', '未开始', '已截止', '查看原文']} change={setPhase}/>
         <button className="sort" onClick={() => setSort(!sort)}><ArrowDownWideNarrow size={16}/>{sort ? '截止优先' : '最新发布'}</button>
       </div>
@@ -94,7 +96,7 @@ export function News({ query, favorites, saved, open, now, go }: {
         </article>
       })}
       {!rows.length && <Empty>{favorites && !saved.urls.length ? '点击公告旁的星标，即可保存到这台设备。' : '没有匹配的公告。'}
-        <button onClick={() => {setCity(''); setSchool(''); setTab('全部'); setPhase(''); go('news')}}>查看全部公告</button>
+        <button onClick={() => {setProvince(''); setCity(''); setSchool(''); setTab('全部'); setPhase(''); go('news')}}>查看全部公告</button>
       </Empty>}
       <More count={rows.length} shown={limit} more={() => setLimit(limit + 12)}/>
     </section>

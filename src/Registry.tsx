@@ -5,7 +5,8 @@ import { matches } from './domain/platform'
 import registry from './data/registry.json'
 import networkData from './data/network.json'
 import type { Discovery } from '../scripts/discovery'
-import { Empty, Link, More, platform, Seal, Select, type Navigate, type Open } from './shared'
+import { Empty, Link, More, platform, RegionFilter, Seal, Select, type Navigate, type Open } from './shared'
+import { provinceOf } from './domain/regions'
 
 const network = networkData as Record<string, Discovery>
 const sections = ['院校与研究所', '院系与团队', '重点实验室', '数据来源']
@@ -53,12 +54,13 @@ export function Channels({ id }: { id: School }) {
 export default function Registry({ query, go, open }: { query: string; go: Navigate; open: Open }) {
   const [section, setSection] = useState(query.includes('实验室') ? 2 : 0)
   const [filter, setFilter] = useState('')
+  const [province, setProvince] = useState('')
   const [city, setCity] = useState('')
   const [limit, setLimit] = useState(24)
   const [coverage, setCoverage] = useState('')
   const orgs = entryStats.filter(row => {
     const s = schools[row.id]
-    return (!filter || s.tags.includes(filter)) && (!city || s.city === city)
+    return (!filter || s.tags.includes(filter)) && (!province || provinceOf(s.city) === province) && (!city || s.city === city)
       && (!coverage || (coverage === '首页未解析' ? network[row.id]?.home === false :
         coverage === '有公告' ? row.notices : row.teachers))
       && matches(`org_${row.id}`, query, s.subjects || '')
@@ -73,14 +75,14 @@ export default function Registry({ query, go, open }: { query: string; go: Navig
     <div className="panel">
       <div className="tabs">{sections.map((name, i) =>
         <button key={name} aria-pressed={section === i} onClick={() => {
-          setFilter(''); setCity(''); setCoverage(''); setLimit(24); setSection(i)
+          setFilter(''); setProvince(''); setCity(''); setCoverage(''); setLimit(24); setSection(i)
         }}>{name}</button>)}</div>
       <div className="filters">
         <Select label={['全部项目', '机构类型', '全部名录', '全部栏目'][section]} value={filter} change={setFilter}
           options={[tags, ['高校', '研究所', '实验室'], ['已收录师资', '官网发现', ...Object.values(labels)],
             ['已接入', '待复查', '招生', '师资', '院系', '科研平台', '实验室']][section]}/>
         {section === 0 && <>
-          <Select label="全部地区" value={city} change={setCity} options={[...new Set(schoolIds.map(id => schools[id].city))]}/>
+          <RegionFilter province={province} city={city} cities={[...new Set(schoolIds.map(id => schools[id].city))]} change={(p, c) => { setProvince(p); setCity(c) }}/>
           <Select label="收录情况" value={coverage} change={setCoverage} options={['有公告', '有教师', '首页未解析']}/>
         </>}
         <span className="muted">共 {count} 条</span>
@@ -92,7 +94,7 @@ export default function Registry({ query, go, open }: { query: string; go: Navig
         <p>上次发现任务解析了 {homepageCount} / {Object.keys(network).length} 个机构首页。下方为自动发现及预置的栏目。“已接入”栏目会自动检查公告或师资名录，其他链接供查阅。</p>
       </div>}
     </div>
-    {count === 0 && <Empty>没有匹配记录，请尝试其他关键词或栏目。<button onClick={() => { setFilter(''); setCity(''); setCoverage(''); go('schools') }}>重置查询</button></Empty>}
+    {count === 0 && <Empty>没有匹配记录，请尝试其他关键词或栏目。<button onClick={() => { setFilter(''); setProvince(''); setCity(''); setCoverage(''); go('schools') }}>重置查询</button></Empty>}
     <div className="grid">
       {section === 0 && orgs.slice(0,limit).map(row => {
         const s = schools[row.id]
