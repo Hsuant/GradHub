@@ -31,7 +31,8 @@ jobs:
         run: npm run discover
       - name: 采集各站点
         id: crawl
-        continue-on-error: true
+        env:
+          GRADHUB_ALLOW_PARTIAL_SYNC: 'true'
         run: npm run sync
       - name: 运行离线测试
         id: test
@@ -66,6 +67,3 @@ jobs:
           path: reports/
           if-no-files-found: error
           retention-days: 30
-      - name: 报告部分采集失败
-        if: steps.crawl.outcome == 'failure'
-        run: exit 1

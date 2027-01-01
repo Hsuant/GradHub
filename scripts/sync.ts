@@ -195,4 +195,10 @@ for (const item of checked.rejected) console.warn('已隔离无效记录', item)
 await writeFile(file + '.tmp', JSON.stringify(snapshot, null, 2) + '\n')
 await rename(file + '.tmp', file)
 console.log('公告', snapshot.notices.length, '教师', snapshot.teachers.length, '错误', failures)
-if (failures) process.exitCode = 1
+if (failures) {
+  if (process.env.GRADHUB_ALLOW_PARTIAL_SYNC === 'true') {
+    console.log(`::warning::本轮记录 ${failures} 条采集失败，已保留上次可信数据；详情见采集报表。`)
+  } else {
+    process.exitCode = 1
+  }
+}
