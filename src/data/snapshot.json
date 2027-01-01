@@ -23347,7 +23347,8 @@
     },
     "https://cs.fudan.edu.cn/24753/list.htm": {
       "date": "2027-01-01",
-      "count": 2
+      "count": 2,
+      "failed": true
     },
     "https://cs.fudan.edu.cn/xyjj/list.htm": {
       "date": "2027-01-01",
@@ -23372,7 +23373,8 @@
     },
     "https://cs.pku.edu.cn/zsxx/yjszs.htm": {
       "date": "2027-01-01",
-      "count": 1
+      "count": 1,
+      "failed": true
     },
     "https://cs.ustc.edu.cn/20160/list.htm": {
       "date": "2027-01-01",
@@ -23484,7 +23486,8 @@
     },
     "https://graduate.neau.edu.cn/zsgz/zsjz.htm": {
       "date": "2027-01-01",
-      "count": 1
+      "count": 1,
+      "failed": true
     },
     "https://graduate.pumc.edu.cn/zsw/tms_xly_.htm": {
       "date": "2027-01-01",
@@ -24239,8 +24242,7 @@
     },
     "https://yjsy.ncu.edu.cn/zsgz/sszs.htm": {
       "date": "2027-01-01",
-      "count": 3,
-      "failed": true
+      "count": 3
     },
     "https://yjsy.shutcm.edu.cn/1118/list.htm": {
       "date": "2027-01-01",
@@ -24307,9 +24309,14 @@
       "date": "2027-01-01",
       "count": 1
     },
+    "https://yz.cumtb.edu.cn/index/newslist.html?type=1&class_id=156": {
+      "date": "2027-01-01",
+      "count": 0
+    },
     "https://yz.jiangnan.edu.cn/sszs.htm": {
       "date": "2027-01-01",
-      "count": 1
+      "count": 1,
+      "failed": true
     },
     "https://yz.neu.edu.cn/5932/list.htm": {
       "date": "2027-01-01",
@@ -24411,6 +24418,10 @@
       "count": 1
     },
     "https://yz.zzu.edu.cn/index.htm": {
+      "date": "2027-01-01",
+      "count": 0
+    },
+    "https://yz.zzu.edu.cn/lmy.jsp?urltype=tree.TreeTempUrl&wbtreeid=1070": {
       "date": "2027-01-01",
       "count": 0
     },
