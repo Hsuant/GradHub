@@ -116,17 +116,23 @@ npm run preview
 | `npm run sync -- --full` | 重新读取配置范围内的列表、正文与教师详情，仍保留翻页上限 |
 | `npm run update -- update.json --check` | 校验人工更新文件，不写入正式数据 |
 | `npm run update -- update.json` | 正式导入人工更新 |
+| `npm run add -- notice --url <原文> --unit <单位> --check` | 从原始页面提取公告草稿并预览，不写入 |
+| `npm run add -- notice --url <原文> --unit <单位>` | 从原始页面提取并写入人工公告；可用参数覆盖识别结果 |
+| `npm run add -- teacher --url <主页> --unit <单位> --name <姓名> --role <职称>` | 从公开师资主页补录教师资料 |
+| `npm run import:issue` | 在 Actions 中解析已审核的 GitHub Issue 表单并写入人工资料 |
 | `npm test` | 运行解析、归属、合并、日期、人工修订与排名测试 |
 | `npm run build` | 执行 TypeScript 检查并生成 `dist/` |
+| `npm run report` | 根据当前快照生成 Markdown、JSON 与 CSV 报表，写入 `reports/` |
 | `npm run preview` | 本地预览最近一次构建 |
 
 ## 使用方法
 
-1. **查通知**：进入「推免资讯」，先按活动类型筛选，再选择地区、院校或报名状态。列表中的「报名中」「未开始」「已截止」「查看原文」是时间窗口提示，资格、名额与材料要求以官方原文为准。点击条目可查看详情、收藏或前往原文。
-2. **选机构**：进入「院校机构」，按建设项目、地区和收录情况筛选。点击高校可查看院系、官网栏目、教师与公告入口。「数据来源」页签展示自动发现的栏目及最近检查日期。
+1. **查通知**：进入「推免资讯」，先按活动类型筛选，再选择省份，在弹出的城市面板中选择具体城市，也可选择「全省」，然后按院校或报名状态继续筛选。列表中的「报名中」「未开始」「已截止」「查看原文」是时间窗口提示，资格、名额与材料要求以官方原文为准。点击条目可查看详情、收藏、分享或前往原文。详情中的「分享资讯」会调用系统分享面板，不支持时自动复制可直达该公告的链接；打开分享链接会直接弹出对应资讯。
+2. **选机构**：进入「院校机构」，按建设项目、省市两级地区和收录情况筛选。点击高校可查看院系、官网栏目、教师与公告入口。「数据来源」页签展示自动发现的栏目及最近检查日期。
 3. **找导师**：进入「导师库」，输入研究方向关键词，例如「机器学习」「自然语言处理」，或输入姓名和院校。搜索结果可继续按院校、院系筛选，每条记录都能回到公开师资页面。
 4. **做对比**：进入「对比排名」，选择「公告数量」或「教师数量」榜单，把 2–3 所目标院校加入对比。榜单同数并列，仅反映本站收录量，不能衡量学术实力或录取难度。
 5. **常回看**：点击公告右侧星标保存到「我的收藏」。收藏保存在当前浏览器，清除站点数据后需要重新标记。
+6. **共建设**：进入「数据共建」，可读取官方原文预填公告，或手动填写公告、教师资料并生成 GitHub Issue。仓库也提供对应的 GitHub Issue Forms。
 
 > [!TIP]
 > 搜索支持空格分隔的组合关键词。例如在推免资讯中搜索「北京 夏令营」，或在导师库中搜索「清华 机器学习」。
@@ -178,7 +184,48 @@ npm run sync -- pku thu
 
 计划每天北京时间 08:17 发现新栏目，并在其余时段每两小时同步一次。实际触发时间取决于 Actions 队列。测试与构建通过后，工作流只提交有变化的 `snapshot.json` 与 `network.json`。手动触发工作流同样会执行发现、同步、测试与构建。
 
+每次运行结束都会生成数据采集报表，即使部分阶段失败也会保留现场信息：
+
+- Actions 运行摘要页直接展示运行结论、阶段结果、数据概况、近期可行动公告、同步失败来源和首页未解析机构。
+- 同一任务自动上传 `gradhub-sync-report` 产物，保留 30 天，可在运行页面底部下载。
+- 产物包含 `sync-report.md`、`sync-report.json`、`source-status.csv` 与 `unresolved-institutions.csv`。
+
+本地可执行 `npm run report` 生成相同格式的报表，输出目录 `reports/` 不进入 Git。
+
 ## 人工维护与纠错
+
+人工新增有两条路径：面向维护者与外部贡献者的 GitHub Issue 表单，以及直接对着官方原始页面提取的网页/命令行工具。两者最终都写入 [manual.json](src/data/manual.json)，不会改写自动快照。
+
+### 从 GitHub 表单新增
+
+1. 打开仓库的 **Issues → New issue**，选择「新增推免公告」「新增教师资料」或「补充机构资料」。[数据共建页](src/Contribute.tsx)也能生成预填好的 Issue。
+2. 填写单位标识与官方 HTTPS 链接，勾选“已打开官方原始页面并核对”。Issue 提交后只带 `data-submission` 标签，不会直接进入数据。
+3. 维护者对照原文复核，并为 Issue 添加 **`data-approved`** 标签。只有这个标签会触发 [manual-intake.yml](.github/workflows/manual-intake.yml)。
+4. 工作流只解析白名单表单字段，经 `mergeManual` 校验官方域名、日期关系、单位归属和联系方式边界，再运行测试与构建。全部通过后才提交 `manual.json` 并关闭 Issue；失败则不写入。
+
+表单导入是幂等的：同一公告按 URL 覆盖，同一教师按单位、姓名与主页覆盖。单位标识可在站点“院校机构”查询，或运行 `npm run update -- --units 关键词`。Issue 正文属于外部输入，导入器不会执行其中的脚本、命令或链接。
+
+### 从官方原文新增
+
+部署到 Vercel 后，「数据共建」页的“读取原文”会调用 [api/extract.ts](api/extract.ts)。服务端遵守 `robots.txt`，只允许 `edu.cn`、`ac.cn`、`cas.cn` 官方域名，从原始页面预填标题、发布日期、类别和截止时间；确认提交前仍可逐项修改。Vite 纯本地开发没有 `/api` 函数，此时可直接手填，或使用下面的命令行读取同一页面：
+
+```bash
+# 先预览提取结果，不写入
+npm run add -- notice --url https://astro.tsinghua.edu.cn/info/1089/2319.htm --unit astro --check
+
+# 确认后写入；可显式覆盖自动识别值
+npm run add -- notice --url https://astro.tsinghua.edu.cn/info/1089/2319.htm --unit astro \
+  --title "清华大学天文系2026冬季优秀大学生科研训练" --category 科研训练 \
+  --published 2026-12-14 --deadline 2026-12-30T09:00
+
+# 教师资料：研究方向可从公开主页提取，也可用 --research 填写
+npm run add -- teacher --url https://cs.pku.edu.cn/teacher/1.htm --unit pkcs \
+  --name "示例教师" --role "教授" --research "机器学习" --check
+```
+
+命令行和网页 API 与导入器共享同一套原文解析和领域校验。自动提取是草稿辅助，不能代替对官方原文的确认。
+
+### 批量导入与修订
 
 维护者可以在本地使用 UTF-8 JSON 批量补充或修正数据，无需直接修改自动快照。先查询所属单位标识：
 
@@ -227,26 +274,29 @@ npm run update -- update.json
 - 公告、教师和栏目地址应使用所属单位官网的规范 HTTPS 地址。程序会检查字段、单位归属、官方域名与日期逻辑，内容真实性由维护者对照原文确认。
 - 校级资料使用 `org_pku`、`org_thu` 等标识，具体院系优先使用对应的院系单位标识。
 - 自动同步不会覆盖 `manual.json`。删除相应人工修订即可恢复自动数据；来自多个出处的公告需要逐个处理 `withdraw`。
+- `sync` 落盘前还会执行 `sanitizeSnapshot`：未知单位、非 HTTPS 地址、无效日期、倒序截止时间、重复键或含联系方式的自动记录会被隔离并打印原因，避免单条脏数据阻断整轮有效更新。
 
 ## 项目结构
 
 | 层次 | 关键文件 | 职责 |
 | --- | --- | --- |
 | 领域模型 | [catalog.ts](src/domain/catalog.ts) | 定义学校、单位、教师、公告、快照及类别等核心模型，教师与公告通过单位关联上级机构 |
-| 领域服务 | [platform.ts](src/domain/platform.ts) | `Platform` 合并自动快照、人工核对和人工修订，完成去重、冲突处理、统计与排名；状态和匹配为纯函数 |
-| 人工规则 | [manual.ts](src/domain/manual.ts) | 校验并合并人工更新，保护官方域名、日期逻辑与联系方式边界 |
+| 领域服务 | [platform.ts](src/domain/platform.ts)、[sharing.ts](src/domain/sharing.ts) | `Platform` 合并自动快照、人工核对和人工修订，完成去重、冲突处理、统计与排名；单条资讯分享链接使用纯函数编码与还原 |
+| 人工规则 | [manual.ts](src/domain/manual.ts)、[submission.ts](src/domain/submission.ts) | 校验并合并人工更新；生成和解析 GitHub Issue 表单，保护官方域名、日期逻辑与联系方式边界 |
+| 地区模型 | [regions.ts](src/domain/regions.ts) | 省级行政区到院校城市的静态映射，为资讯和机构目录提供“先省后市”的弹层筛选 |
 | 发现与采集 | [discover.ts](scripts/discover.ts)、[discovery.ts](scripts/discovery.ts) | 官网栏目发现、通用列表解析、研究员目录解析与受控并发 |
 | 同步与解析 | [sync.ts](scripts/sync.ts)、[parse.ts](scripts/parse.ts)、[http.ts](scripts/http.ts) | 调度采集任务；`SiteReader` 封装 robots、限速、重试、编码与 PDF；专用解析器提取公告、师资和简介 |
+| 人工新增 | [add.ts](scripts/add.ts)、[import-issue.ts](scripts/import-issue.ts)、[validate.ts](scripts/validate.ts)、[api/extract.ts](api/extract.ts) | 原文 URL 草稿提取、Issue 导入、快照落盘前隔离；Vercel 函数为网页提供原文读取 |
 | 数据与来源 | [registry.json](src/data/registry.json)、[snapshot.json](src/data/snapshot.json)、[network.json](src/data/network.json) | 机构底册、自动采集快照、官网发现目录及同步状态 |
 | 人工资料 | [verified.ts](src/data/verified.ts)、[manual.json](src/data/manual.json) | 经核对的历史资料与可回滚的人工修订 |
-| 前端展示 | [main.tsx](src/main.tsx)、[News.tsx](src/News.tsx)、[Directory.tsx](src/Directory.tsx)、[Registry.tsx](src/Registry.tsx) | 路由、资讯筛选、详情、教师库、对比排名、机构目录与本机收藏 |
+| 前端展示 | [main.tsx](src/main.tsx)、[News.tsx](src/News.tsx)、[Directory.tsx](src/Directory.tsx)、[Registry.tsx](src/Registry.tsx)、[Contribute.tsx](src/Contribute.tsx) | 路由、资讯筛选、详情、教师库、对比排名、机构目录、数据共建与本机收藏 |
 | 测试 | [tests](tests) | 覆盖解析规则、官方归属、人工更新、日期冲突、并列排名与数据一致性 |
 
 ### 技术栈
 
 **前端**：React 19、TypeScript 6、Vite 8、Lucide 图标、原生 CSS  
 **采集**：Node.js 24、Cheerio、robots-parser、unpdf、原生 `fetch`  
-**测试与交付**：Node.js Test Runner、TypeScript 严格检查、GitHub Actions、Vercel 静态构建
+**测试与交付**：Node.js Test Runner、TypeScript 严格检查、GitHub Actions、Vercel 静态构建与 Node.js Function
 
 ## 部署与域名
 
@@ -263,11 +313,13 @@ npm run update -- update.json
 ### Vercel
 
 - 配置文件：[vercel.json](vercel.json)，已声明 Vite 框架、依赖安装、构建命令与输出目录
-- 框架：Vite 静态站点
+- 框架：Vite 前端；`api/extract.ts` 自动成为 Vercel Node.js Function
 - Node.js：24.x
 - 构建命令：`npm run build`
 - 输出目录：`dist`
-- 路由：哈希路由，无需后端或数据库
+- 路由：页面使用哈希路由；仅“读取原文”调用同源 `/api/extract`，不需要数据库或浏览器端密钥
+
+Fork 后若仓库不再是 `Hsuant/GradHub`，在 Vercel 设置环境变量 `VITE_GITHUB_REPO=<owner>/<repo>`，或在本地 `.env` 中覆盖。GitHub Issue 导入依赖仓库自带的 Actions，不依赖 Vercel。
 
 若启用 Git 自动构建，需要确认数据机器人提交能够触发新部署。源码仓库使用 [CC BY-NC 4.0](LICENSE) 许可，转载请注明出处并遵循非商业使用条款。
 
