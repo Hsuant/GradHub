@@ -1,0 +1,294 @@
+<div align="center">
+  <img src="docs/images/hero-banner.jpg" alt="GradHub 保研推免信息平台：把散落在官网的招生信息，汇成一张清晰的升学地图" width="100%" />
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-6-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 6" />
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 8" />
+  <img src="https://img.shields.io/badge/Node.js-24-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 24" />
+  <img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-f0a020?style=flat-square&logo=creativecommons&logoColor=white" alt="CC BY-NC 4.0" />
+  <img src="https://img.shields.io/badge/Planned%20Domain-gradhub.devnest.top-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Planned domain: gradhub.devnest.top" />
+</p>
+
+<p align="center">
+  <b>把分散的官网信息，整理成清晰的升学路线。</b><br/>
+  面向保研学生的高校、研究所、实验室与推免信息一站式平台
+</p>
+
+<p align="center">
+  <a href="#核心功能">核心功能</a> ·
+  <a href="#界面一览">界面一览</a> ·
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#自动采集与更新">自动采集</a> ·
+  <a href="#人工维护与纠错">人工更新</a> ·
+  <a href="#写在最后">写在最后</a>
+</p>
+
+## 项目简介
+
+保研季的信息散落在高校研究生院、学院官网、中科院研究所和实验室的各个栏目中。通知更新快，截止日期各不相同，同一条公告还可能出现多个版本。
+
+**GradHub** 把「自动发现数据源 → 增量采集 → 校验与整合 → 检索对比 → 人工纠错」做成一条可持续运行的链路。前端使用 **React + TypeScript + Vite** 构建为静态站点，采集器使用 **Node.js** 独立运行。源码随附经过核对的本地快照，打开页面即可检索，无需等待目标官网响应。
+
+| 230 | 245 | 2,958 | 147 | 116 |
+| :---: | :---: | :---: | :---: | :---: |
+| 自动采集入口 | 整合后公告 | 师资记录 | 双一流高校 | 中科院单位及下属记录 |
+
+<sub>数据为当前源码与所附数据的展示口径。收录数量会随官网变更和同步范围变化，不代表全国所有院系的完整覆盖。</sub>
+
+## 核心功能
+
+| 模块 | 你可以做什么 | 设计亮点 |
+| --- | --- | --- |
+| **推免资讯** | 按夏令营、预推免、冬令营、推免招生、科研训练筛选；按地区、院校和报名状态定位机会；查看发布日、截止日期与官方原文 | 发布时间按北京时间计算，区分未开始、报名中、已截止和待核实；可按「截止优先」排序，不错过近期节点 |
+| **院校机构** | 检索高校、中科院研究所与下属单位；按 985、211、双一流、中科院筛选；查看院系、研究所、重点实验室与机构简介 | 院校与单位采用分层模型，公告、教师都归属于明确单位；历史名称与官网新发现实验室分别标注来源 |
+| **导师库** | 按院校、院系筛选；用姓名、职称或研究方向组合搜索；回到教师官方主页核实 | 每条师资记录保留公开出处；区分研究部门与个人研究方向；不采集联系方式，不把名录收录等同于招生资格 |
+| **对比排名** | 在「公告数量」与「教师数量」间切换，按并列名次查看收录情况；选择 2–3 所高校逐项对比 | 对比表覆盖城市、建设项目、建设学科、收录机构、师资与公告数量、活动类型、最近发布等信息 |
+| **我的收藏** | 星标感兴趣的通知，在「我的收藏」中集中回看 | 收藏仅保存在当前浏览器，不需要注册账号，不上传个人数据 |
+| **数据来源** | 查看每个入口的最近成功日期、条目数、同步失败状态；浏览官网发现链接与停用入口 | 自动发现与人工维护相互独立，来源可追溯，异常不会被静默忽略 |
+
+## 界面一览
+
+<p align="center">
+  <img src="docs/images/showcase-grid.jpg" alt="GradHub 界面与使用方法四格图" width="100%" />
+</p>
+
+- **01 掌握动态**：在「推免资讯」中切换活动类型，组合地区、院校与报名状态，快速找到仍可报名的项目。
+- **02 浏览机构**：在「院校机构」中查看高校、院系团队、重点实验室和数据来源，点开机构卡片查看官网栏目。
+- **03 搜索导师**：在「导师库」输入研究方向，例如「机器学习」，再按院校或院系缩小范围，通过官方链接核对详情。
+- **04 对比目标**：在「对比排名」中点击「加入对比」，选择 2–3 所高校后，对比表会显示在榜单上方。
+
+## 项目特色
+
+### 自动发现，让数据源持续生长
+
+采集不只依赖预先写死的列表。发现任务会从已登记机构的官网和研招入口出发，识别招生、师资、科研平台、院系与重点实验室栏目，并把可稳定解析的入口接入后续同步。中科院研究员名录中具有独立档案链接的师资，也会在姓名可核实后自动收录。
+
+### 兼顾时效与准确
+
+- 通用列表要求存在唯一且有效的发布日期，并回到原文核对标题。
+- 专用解析覆盖不同站点结构，包括分列年月与日期、同源翻页、Nuxt 内嵌数据和直接链接的 PDF。
+- 同一公告的多个官方出处自动合并，不同院系独立发布的同名公告分别保留。
+- 自动解析的截止时间距发布超过 180 天、不同来源时间冲突、正文长期未复核或来源同步失败时，暂停相应倒计时并提示查看原文。
+- 教师目录记录量骤降超过 30% 时保留旧快照，等待复查。
+
+### 自动采集与人工维护协同
+
+自动快照、人工核对资料与人工修订分层保存。维护者可以补充公告、教师、简介与采集入口，也可以覆盖错误日期或撤回指定公告。重新同步不会冲掉人工修订。
+
+### 结构化、模块化、面向对象
+
+领域模型、平台服务、HTTP 客户端、解析器、发现任务和同步任务各司其职。前端构建不依赖采集站点在线，本地快照与静态产物均可复现。
+
+## 快速开始
+
+需要 **Node.js 24** 与 npm。
+
+```bash
+# 在项目根目录安装依赖
+npm ci
+
+# 启动本地开发站点
+npm run dev
+```
+
+默认访问 `http://localhost:5173`。首次启动直接读取随源码提供的快照，不需要先运行爬虫。
+
+```bash
+# 离线运行测试
+npm test
+
+# 类型检查并构建静态站点
+npm run build
+
+# 预览生产构建
+npm run preview
+```
+
+| 命令 | 作用 |
+| --- | --- |
+| `npm run dev` | 启动 Vite 开发服务器 |
+| `npm run discover` | 自动发现官网栏目并更新网络目录 |
+| `npm run discover -- pku thu` | 只检查指定机构的官网栏目，标识省略 `org_` 前缀 |
+| `npm run sync` | 增量采集公告、教师与机构简介，更新快照 |
+| `npm run sync -- pku thu` | 手动刷新指定机构的数据 |
+| `npm run sync -- --full` | 重新读取配置范围内的列表、正文与教师详情，仍保留翻页上限 |
+| `npm run update -- update.json --check` | 校验人工更新文件，不写入正式数据 |
+| `npm run update -- update.json` | 正式导入人工更新 |
+| `npm test` | 运行解析、归属、合并、日期、人工修订与排名测试 |
+| `npm run build` | 执行 TypeScript 检查并生成 `dist/` |
+| `npm run preview` | 本地预览最近一次构建 |
+
+## 使用方法
+
+1. **查通知**：进入「推免资讯」，先按活动类型筛选，再选择地区、院校或报名状态。列表中的「报名中」「未开始」「已截止」「查看原文」是时间窗口提示，资格、名额与材料要求以官方原文为准。点击条目可查看详情、收藏或前往原文。
+2. **选机构**：进入「院校机构」，按建设项目、地区和收录情况筛选。点击高校可查看院系、官网栏目、教师与公告入口。「数据来源」页签展示自动发现的栏目及最近检查日期。
+3. **找导师**：进入「导师库」，输入研究方向关键词，例如「机器学习」「自然语言处理」，或输入姓名和院校。搜索结果可继续按院校、院系筛选，每条记录都能回到公开师资页面。
+4. **做对比**：进入「对比排名」，选择「公告数量」或「教师数量」榜单，把 2–3 所目标院校加入对比。榜单同数并列，仅反映本站收录量，不能衡量学术实力或录取难度。
+5. **常回看**：点击公告右侧星标保存到「我的收藏」。收藏保存在当前浏览器，清除站点数据后需要重新标记。
+
+> [!TIP]
+> 搜索支持空格分隔的组合关键词。例如在推免资讯中搜索「北京 夏令营」，或在导师库中搜索「清华 机器学习」。
+
+## 自动采集与更新
+
+```mermaid
+flowchart LR
+    Official["高校与研究所官网"]:::source --> Discover["Discover<br/>自动发现栏目"]
+    Registry["机构底册<br/>高校 · 中科院单位"]:::source --> Discover
+    Discover --> Network[("network.json<br/>栏目目录与状态")]
+    Network --> Sync["Sync<br/>增量采集与解析"]
+    ManualFeed["人工指定的官方栏目"]:::source --> Sync
+    Official --> Sync
+    Sync --> Snapshot[("snapshot.json<br/>自动快照")]
+    Snapshot --> Platform["Platform<br/>整合 · 去重 · 校验 · 统计"]
+    Verified["verified.ts<br/>人工核对"] --> Platform
+    Revision["manual.json<br/>人工修订"] --> Platform
+    Platform --> Web["React 静态站点<br/>检索 · 筛选 · 对比 · 收藏"]
+
+    classDef source fill:#eaf2ff,stroke:#9ab8f5,color:#183153
+    classDef core fill:#245df2,stroke:#245df2,color:#ffffff
+    class Platform core
+```
+
+### 发现与同步
+
+```bash
+# 全量发现一轮，再同步一轮
+npm run discover
+npm run sync
+
+# 只更新北京大学与清华大学
+npm run discover -- pku thu
+npm run sync -- pku thu
+```
+
+发现与同步是两个步骤。先发现，再同步，新增栏目才会贡献公告或师资。执行本地命令只更新工作区文件，不会自动提交 Git。已构建的站点需要重新构建后才会展示新快照。
+
+- **发现**：从官网导航和预置研招入口提取目标栏目。每个机构每轮限制访问页数，985 高校最多 16 页，其余机构最多 10 页，优先检查推免、研究员目录及尚未检查的入口。
+- **访问规范**：`SiteReader` 按站点读取 `robots.txt`、限速与重试，支持编码识别、同源重定向及文字版 PDF。每个站点串行访问，不同站点有限并发，不执行第三方页面脚本。
+- **增量策略**：每个普通列表每轮最多读取三页。新公告、标题或发布日期变化、近 45 天公告、未截止公告与上次读取失败的正文会优先复查。
+- **异常隔离**：部分入口失败时，其他成功结果仍会写入快照，命令返回非零状态。失败的来源会保留上次可信数据并标记状态，页面暂停对应自动倒计时。
+- **人工全量**：`npm run sync -- --full` 忽略当天缓存重新检查配置范围，但不会突破每轮翻页上限。
+
+### 自动更新计划
+
+[GitHub Actions 工作流](.github/workflows/sync.yml)默认关闭。启用时，在仓库变量中设置 `GRADHUB_AUTO_SYNC` 为 `true`，并允许工作流向默认分支写入快照。
+
+计划每天北京时间 08:17 发现新栏目，并在其余时段每两小时同步一次。实际触发时间取决于 Actions 队列。测试与构建通过后，工作流只提交有变化的 `snapshot.json` 与 `network.json`。手动触发工作流同样会执行发现、同步、测试与构建。
+
+## 人工维护与纠错
+
+维护者可以在本地使用 UTF-8 JSON 批量补充或修正数据，无需直接修改自动快照。先查询所属单位标识：
+
+```bash
+npm run update -- --units 中山大学
+```
+
+将更新内容保存为 `update.json`。下例按 URL 修订一条已收录公告：
+
+```json
+{
+  "notices": [
+    {
+      "unit": "sysucs",
+      "title": "计算机学院2026年夏令营活动通知",
+      "category": "夏令营",
+      "published": "2026-06-12",
+      "deadline": "2026-06-28",
+      "summary": "截止日期适用于线下直博申请。线上宣讲的报名方式请查看原文。",
+      "url": "https://cse.sysu.edu.cn/article/3565"
+    }
+  ]
+}
+```
+
+```bash
+# 只校验，不修改正式数据
+npm run update -- update.json --check
+
+# 校验通过后正式写入
+npm run update -- update.json
+```
+
+正式导入会更新 [manual.json](src/data/manual.json)。未填写的字段组保持原样，建议修改前保留原文件副本。
+
+| 字段组 | 用途与规则 |
+| --- | --- |
+| `notices` | 公告数组，按 URL 覆盖。必填 `unit`、`title`、`category`、`published`、`url`；可选 `start`、`deadline`、`summary` |
+| `teachers` | 教师数组，按 `unit`、`name`、`url` 匹配。填写 `role`、`research`，可填 `department`。不导入邮箱、电话等联系方式 |
+| `intros` | 单位标识到简介文本的映射 |
+| `sources` | 每项包含 `unit`、`url`，为某单位增加或替换通用招生栏目，下一次同步生效 |
+| `withdraw` | 要隐藏的公告原文 URL 数组。多出处公告需逐个撤回；重新导入同一 URL 可恢复 |
+
+- 一般公告使用 `YYYY-MM-DD`，需要精确到分钟时使用北京时间 `YYYY-MM-DDTHH:mm`。
+- 公告类别限定为 `夏令营`、`预推免`、`冬令营`、`推免招生`、`科研训练`。
+- 公告、教师和栏目地址应使用所属单位官网的规范 HTTPS 地址。程序会检查字段、单位归属、官方域名与日期逻辑，内容真实性由维护者对照原文确认。
+- 校级资料使用 `org_pku`、`org_thu` 等标识，具体院系优先使用对应的院系单位标识。
+- 自动同步不会覆盖 `manual.json`。删除相应人工修订即可恢复自动数据；来自多个出处的公告需要逐个处理 `withdraw`。
+
+## 项目结构
+
+| 层次 | 关键文件 | 职责 |
+| --- | --- | --- |
+| 领域模型 | [catalog.ts](src/domain/catalog.ts) | 定义学校、单位、教师、公告、快照及类别等核心模型，教师与公告通过单位关联上级机构 |
+| 领域服务 | [platform.ts](src/domain/platform.ts) | `Platform` 合并自动快照、人工核对和人工修订，完成去重、冲突处理、统计与排名；状态和匹配为纯函数 |
+| 人工规则 | [manual.ts](src/domain/manual.ts) | 校验并合并人工更新，保护官方域名、日期逻辑与联系方式边界 |
+| 发现与采集 | [discover.ts](scripts/discover.ts)、[discovery.ts](scripts/discovery.ts) | 官网栏目发现、通用列表解析、研究员目录解析与受控并发 |
+| 同步与解析 | [sync.ts](scripts/sync.ts)、[parse.ts](scripts/parse.ts)、[http.ts](scripts/http.ts) | 调度采集任务；`SiteReader` 封装 robots、限速、重试、编码与 PDF；专用解析器提取公告、师资和简介 |
+| 数据与来源 | [registry.json](src/data/registry.json)、[snapshot.json](src/data/snapshot.json)、[network.json](src/data/network.json) | 机构底册、自动采集快照、官网发现目录及同步状态 |
+| 人工资料 | [verified.ts](src/data/verified.ts)、[manual.json](src/data/manual.json) | 经核对的历史资料与可回滚的人工修订 |
+| 前端展示 | [main.tsx](src/main.tsx)、[News.tsx](src/News.tsx)、[Directory.tsx](src/Directory.tsx)、[Registry.tsx](src/Registry.tsx) | 路由、资讯筛选、详情、教师库、对比排名、机构目录与本机收藏 |
+| 测试 | [tests](tests) | 覆盖解析规则、官方归属、人工更新、日期冲突、并列排名与数据一致性 |
+
+### 技术栈
+
+**前端**：React 19、TypeScript 6、Vite 8、Lucide 图标、原生 CSS  
+**采集**：Node.js 24、Cheerio、robots-parser、unpdf、原生 `fetch`  
+**测试与交付**：Node.js Test Runner、TypeScript 严格检查、GitHub Actions、Vercel 静态构建
+
+## 部署与域名
+
+### 推荐域名
+
+| 项目 | 内容 |
+| --- | --- |
+| 根域名 | `devnest.top` |
+| 推荐子域名 | `gradhub` |
+| 完整地址 | `https://gradhub.devnest.top` |
+
+`gradhub` 与项目名称一致，简短易记，也延续了 `devnest.top` 的开发者社区气质。顶部视觉图使用该地址作为**拟部署地址**。当前仅提供源码，域名解析与线上部署尚未启用。
+
+### Vercel
+
+- 配置文件：[vercel.json](vercel.json)，已声明 Vite 框架、依赖安装、构建命令与输出目录
+- 框架：Vite 静态站点
+- Node.js：24.x
+- 构建命令：`npm run build`
+- 输出目录：`dist`
+- 路由：哈希路由，无需后端或数据库
+
+若启用 Git 自动构建，需要确认数据机器人提交能够触发新部署。源码仓库使用 [CC BY-NC 4.0](LICENSE) 许可，转载请注明出处并遵循非商业使用条款。
+
+## 使用边界与说明
+
+> [!IMPORTANT]
+> GradHub 帮助你更快发现和整理公开信息，最终报名条件、时间节点、材料要求与录取政策请以招生单位最新官方原文为准。
+
+- 当前底册覆盖全国双一流高校、原 985 与 211 高校及中科院主要研究单位，具体院系、导师与公告的接入深度不同。
+- 自动发现限定在登记机构及其官网域名范围内，并非对全网的开放式搜索。新增机构可在底册与人工规则中维护。
+- 登录页面、验证码、扫描件 OCR 以及必须执行浏览器脚本才能出现的内容没有通用解析保证，可通过人工补录接入。
+- 师资名录只表示官网公开列出的研究人员，不证明其当年一定招收推免生。
+- 排名仅反映本站收录量。覆盖范围不同会直接影响名次，不能用它评价学校实力或录取难度。
+
+## 写在最后
+
+<p align="center"><i>写给正在走向下一站的你</i></p>
+
+> 作者也走过保研这条路，深知在众多官网之间反复查找、核对截止日期的艰辛。愿这份整理能替你省下一些时间与焦虑，让最后这几步走得更清楚、更从容。若它能为你带来一点帮助，便是这个项目最大的意义。
+
+<p align="center">
+  愿你认真准备，也从容抵达。<br/>
+  <sub>GradHub · 让每一份努力，都有清晰的方向</sub>
+</p>
