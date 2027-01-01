@@ -66,7 +66,7 @@ select:hover { border-color: #93afff }
 .news-row { margin: 0 26px; display: flex; align-items: center; gap: 16px; padding: 23px 0 }
 .news-row + .news-row { border-top: 1px solid var(--line) }
 .article { flex: 1; text-align: left; gap: 18px; min-width: 0 }
-.seal { width: 50px; height: 50px }
+.seal { width: 50px; height: 50px; flex: none; border: 1px solid #e9edf4; border-radius: 10px; background: white; object-fit: contain }
 .content { flex: 1; min-width: 0 }
 .headline { display: block; font-size: 16px; line-height: 1.65; color: #192942; overflow-wrap: anywhere }
 .headline { text-wrap: balance }
@@ -124,7 +124,7 @@ footer { padding: 34px 0; justify-content: space-between; gap: 12px; color: var(
 .card a, .actions { margin-top: auto }
 .actions, .source { width: 100%; justify-content: space-between; gap: 10px }
 .org { gap: 12px; font-size: 16px; text-align: left }
-.org .seal { width: 42px; height: 42px }
+.org .seal { width: 42px; height: 42px; border-radius: 8px }
 .ranking { padding-bottom: 12px }
 .ranking p { margin: 15px 26px }
 .rank-row { gap: 24px; margin: 0 26px; padding: 12px 0; border-top: 1px solid var(--line) }

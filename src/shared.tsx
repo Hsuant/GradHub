@@ -12,16 +12,7 @@ export type Saved = { urls: string[]; toggle: (url: string) => void }
 export type Open = (item: Notice | School | 'sources') => void
 
 export function Seal({ id }: { id: School }) {
-  const { short, color } = schools[id]
-  return <svg className="seal" viewBox="0 0 52 52" aria-hidden="true" style={{ color }}>
-    <g stroke="currentColor" fill="none">
-      <circle cx="26" cy="26" r="24" strokeWidth="1.6"/>
-      <circle cx="26" cy="26" r="20.8" strokeDasharray="1 1.4" strokeWidth="2"/>
-      <circle cx="26" cy="26" r="18.7"/>
-    </g>
-    <path fill="currentColor" d="M26 10l1.1 2.3 2.7.4-1.9 1.8.4 2.6-2.3-1.2-2.3 1.2.4-2.6-1.9-1.8 2.7-.4zM18 36q8-2 8 2 0-4 8-2v3q-4-1-8 1-4-2-8-1Z"/>
-    <text x="26" y="31.5" textAnchor="middle" fontWeight="bold" fontSize={short.length === 2 ? 15 : 11} fontFamily="KaiTi,STKaiti,serif" fill="currentColor">{short}</text>
-  </svg>
+  return <img className="seal" src={`${import.meta.env.BASE_URL}badges/${id}.png`} alt="" aria-hidden="true"/>
 }
 
 export function Select({ label, value, options, change }: {

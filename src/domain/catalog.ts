@@ -1,32 +1,32 @@
 import registry from '../data/registry.json' with { type: 'json' }
 
 const featured = {
-  bit: { name: '北京理工大学', short: '北理', city: '北京', color: '#177252', url: 'https://www.bit.edu.cn/' },
-  swufe: { name: '西南财经大学', short: '西财', city: '成都', color: '#2b5a9c', url: 'https://www.swufe.edu.cn/' },
-  bao: { name: '中国科学院国家天文台', short: '天文台', city: '北京', color: '#3254ad', url: 'https://www.bao.ac.cn/' },
-  sioc: { name: '中国科学院上海有机化学研究所', short: '有机所', city: '上海', color: '#1765a2', url: 'https://www.sioc.ac.cn/' },
-  fudan: { name: '复旦大学', short: '复旦', city: '上海', color: '#164591', url: 'https://www.fudan.edu.cn/' },
-  nju: { name: '南京大学', short: '南大', city: '南京', color: '#7034a0', url: 'https://www.nju.edu.cn/' },
-  thu: { name: '清华大学', short: '清华', city: '北京', color: '#853d99', url: 'https://www.tsinghua.edu.cn/' },
-  pku: { name: '北京大学', short: '北大', city: '北京', color: '#a92337', url: 'https://www.pku.edu.cn/' },
-  ustc: { name: '中国科学技术大学', short: '科大', city: '合肥', color: '#1561aa', url: 'https://www.ustc.edu.cn/' },
-  sdu: { name: '山东大学', short: '山大', city: '青岛', color: '#a32239', url: 'https://www.sdu.edu.cn/' },
-  hnu: { name: '湖南大学', short: '湖大', city: '长沙', color: '#aa3641', url: 'https://www.hnu.edu.cn/' },
-  sysu: { name: '中山大学', short: '中大', city: '广州', color: '#19774d', url: 'https://www.sysu.edu.cn/' },
-  ict: { name: '中国科学院计算技术研究所', short: '计算所', city: '北京', color: '#1765a2', url: 'https://www.ict.ac.cn/' },
-  iscas: { name: '中国科学院软件研究所', short: '软件所', city: '北京', color: '#1f589c', url: 'https://www.iscas.ac.cn/' },
-  bza: { name: '北京中关村学院', short: '中关村', city: '北京', color: '#375bdd', url: 'https://www.bza.edu.cn/' },
+  bit: { name: '北京理工大学', short: '北理', city: '北京', url: 'https://www.bit.edu.cn/' },
+  swufe: { name: '西南财经大学', short: '西财', city: '成都', url: 'https://www.swufe.edu.cn/' },
+  bao: { name: '中国科学院国家天文台', short: '天文台', city: '北京', url: 'https://www.bao.ac.cn/' },
+  sioc: { name: '中国科学院上海有机化学研究所', short: '有机所', city: '上海', url: 'https://www.sioc.ac.cn/' },
+  fudan: { name: '复旦大学', short: '复旦', city: '上海', url: 'https://www.fudan.edu.cn/' },
+  nju: { name: '南京大学', short: '南大', city: '南京', url: 'https://www.nju.edu.cn/' },
+  thu: { name: '清华大学', short: '清华', city: '北京', url: 'https://www.tsinghua.edu.cn/' },
+  pku: { name: '北京大学', short: '北大', city: '北京', url: 'https://www.pku.edu.cn/' },
+  ustc: { name: '中国科学技术大学', short: '科大', city: '合肥', url: 'https://www.ustc.edu.cn/' },
+  sdu: { name: '山东大学', short: '山大', city: '青岛', url: 'https://www.sdu.edu.cn/' },
+  hnu: { name: '湖南大学', short: '湖大', city: '长沙', url: 'https://www.hnu.edu.cn/' },
+  sysu: { name: '中山大学', short: '中大', city: '广州', url: 'https://www.sysu.edu.cn/' },
+  ict: { name: '中国科学院计算技术研究所', short: '计算所', city: '北京', url: 'https://www.ict.ac.cn/' },
+  iscas: { name: '中国科学院软件研究所', short: '软件所', city: '北京', url: 'https://www.iscas.ac.cn/' },
+  bza: { name: '北京中关村学院', short: '中关村', city: '北京', url: 'https://www.bza.edu.cn/' },
 }
 
 export type School = keyof typeof featured | keyof typeof registry.orgs
 interface Institution {
-  name: string; city: string; url: string; short: string; color: string
+  name: string; city: string; url: string; short: string
   tags: string[]; subjects?: string; alias?: string
 }
 
 export const schools = Object.fromEntries(Object.entries({ ...registry.orgs, bza: { ...featured.bza, tags: [] } }).map(([id, org]) => {
   const known = featured[id as keyof typeof featured]
-  return [id, { ...org, url: org.url, short: known?.short || org.name.replace(/^中国科学院/, '').slice(0, 2), color: known?.color || '#2c5b9e' }]
+  return [id, { ...org, url: org.url, short: known?.short || org.name.replace(/^中国科学院/, '').slice(0, 2) }]
 })) as Record<School, Institution>
 export const schoolIds = Object.keys(schools) as School[]
 
