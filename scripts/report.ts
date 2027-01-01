@@ -25,6 +25,7 @@ const stages = {
   test: process.env.TEST_OUTCOME ?? '',
   build: process.env.BUILD_OUTCOME ?? '',
   commit: process.env.COMMIT_OUTCOME ?? '',
+  publish: process.env.PUBLISH_OUTCOME ?? '',
 }
 const failedStages = Object.entries(stages).filter(([, value]) => value === 'failure').map(([key]) => key)
 const unresolved = Object.entries(registry.orgs).filter(([id]) => !network[id]?.home)
@@ -93,7 +94,7 @@ function csv(rows: Array<Array<string | number | boolean>>) {
   return rows.map(row => row.map(csvCell).join(',')).join('\r\n') + '\r\n'
 }
 const outcomeText: Record<string, string> = { success: '成功', failure: '失败', skipped: '跳过', cancelled: '已取消', '': '未执行' }
-const stageNames: Array<[keyof typeof stages, string]> = [['discovery', '发现官网栏目'], ['crawl', '采集与同步'], ['test', '离线测试'], ['build', '生产构建'], ['commit', '提交数据快照']]
+const stageNames: Array<[keyof typeof stages, string]> = [['discovery', '发现官网栏目'], ['crawl', '采集与同步'], ['test', '离线测试'], ['build', '生产构建'], ['commit', '提交数据快照'], ['publish', '发布页面到 page 分支']]
 const markdown = [
   '# GradHub 数据采集报表',
   '',

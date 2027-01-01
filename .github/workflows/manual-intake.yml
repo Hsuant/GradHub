@@ -41,6 +41,15 @@ jobs:
             git commit -m "data: import manual submission #${{ github.event.issue.number }}"
             git push
           fi
+      - name: 发布站点到 page 分支
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: page
+          user_name: github-actions[bot]
+          user_email: 41898282+github-actions[bot]@users.noreply.github.com
+          commit_message: "pages: publish manual submission #${{ github.event.issue.number }}"
       - name: 关闭已入库 Issue
         env:
           GH_TOKEN: ${{ github.token }}

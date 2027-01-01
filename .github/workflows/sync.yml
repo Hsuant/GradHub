@@ -50,6 +50,16 @@ jobs:
             git commit -m "data: refresh official sources"
             git push
           fi
+      - name: 发布站点到 page 分支
+        id: publish
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: page
+          user_name: github-actions[bot]
+          user_email: 41898282+github-actions[bot]@users.noreply.github.com
+          commit_message: "pages: publish site from ${{ github.sha }}"
       - name: 生成采集报表
         if: always()
         env:
@@ -58,6 +68,7 @@ jobs:
           TEST_OUTCOME: ${{ steps.test.outcome }}
           BUILD_OUTCOME: ${{ steps.build.outcome }}
           COMMIT_OUTCOME: ${{ steps.commit.outcome }}
+          PUBLISH_OUTCOME: ${{ steps.publish.outcome }}
         run: npm run report
       - name: 上传采集报表
         if: always()

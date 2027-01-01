@@ -185,6 +185,8 @@ npm run sync -- pku thu
 
 计划每天北京时间 08:17 发现新栏目，并在其余时段每两小时同步一次。实际触发时间取决于 Actions 队列。测试与构建通过后，工作流只提交有变化的 `snapshot.json` 与 `network.json`。手动触发工作流同样会执行发现、同步、测试与构建。
 
+测试、构建与数据提交均成功后，工作流还会把本次生成的 `dist/` 发布到 `page` 分支；任一阶段失败时不会覆盖已发布页面。发布结果同样记录在每次运行的采集报表中。
+
 每次运行结束都会生成数据采集报表，即使部分阶段失败也会保留现场信息：
 
 - Actions 运行摘要页直接展示运行结论、阶段结果、数据概况、近期可行动公告、同步失败来源和首页未解析机构。
@@ -202,7 +204,7 @@ npm run sync -- pku thu
 1. 打开仓库的 **Issues → New issue**，选择「新增推免公告」「新增教师资料」或「补充机构资料」。[数据共建页](src/Contribute.tsx)也能生成预填好的 Issue。
 2. 填写单位标识与官方 HTTPS 链接，勾选“已打开官方原始页面并核对”。Issue 提交后只带 `data-submission` 标签，不会直接进入数据。
 3. 维护者对照原文复核，并为 Issue 添加 **`data-approved`** 标签。只有这个标签会触发 [manual-intake.yml](.github/workflows/manual-intake.yml)。
-4. 工作流只解析白名单表单字段，经 `mergeManual` 校验官方域名、日期关系、单位归属和联系方式边界，再运行测试与构建。全部通过后才提交 `manual.json` 并关闭 Issue；失败则不写入。
+4. 工作流只解析白名单表单字段，经 `mergeManual` 校验官方域名、日期关系、单位归属和联系方式边界，再运行测试与构建。全部通过后才提交 `manual.json`，随后将页面发布到 `page` 分支，发布成功后关闭 Issue；导入或校验失败则不写入。
 
 表单导入是幂等的：同一公告按 URL 覆盖，同一教师按单位、姓名与主页覆盖。单位标识可在站点“院校机构”查询，或运行 `npm run update -- --units 关键词`。Issue 正文属于外部输入，导入器不会执行其中的脚本、命令或链接。
 
@@ -310,6 +312,15 @@ npm run update -- update.json
 | 完整地址 | `https://gradhub.devnest.top` |
 
 `gradhub` 与项目名称一致，简短易记，也延续了 `devnest.top` 的开发者社区气质。顶部视觉图使用该地址作为**拟部署地址**。当前仅提供源码，域名解析与线上部署尚未启用。
+
+### GitHub Pages（`page` 分支）
+
+- [sync.yml](.github/workflows/sync.yml) 与 [manual-intake.yml](.github/workflows/manual-intake.yml) 在测试、构建及数据提交成功后，会把 `dist/` 发布到 `page` 分支；任务失败时不会覆盖线上页面。
+- `page` 分支是构建产物分支，每次发布由工作流整目录替换，请勿在其中直接开发或手工合并。
+- 在仓库 **Settings → Pages → Build and deployment** 选择 **Deploy from a branch**，分支选 `page`，目录选 `/ (root)`，保存后站点地址为 `https://<用户名>.github.io/<仓库名>/`；绑定自定义域名后使用自定义地址。
+- Vite 以相对路径输出资源（`base: './'`），项目子路径与自定义域名均可正确加载脚本、样式和图标；站点使用哈希路由，无需额外的 404 回退页。
+- 自动同步默认关闭时，计划任务不会采集或发布页面；`workflow_dispatch` 手动运行仍会执行并发布。人工资料导入完成后也会更新 `page` 分支，两个工作流共用并发组，发布不会互相覆盖。
+- GitHub Pages 只提供静态站点，不包含 Vercel 的 `/api/extract` 函数；「数据共建」的手动填写、复制与 Issue 提交仍可使用，需要自动读取官网原文时请使用 Vercel 部署或本地命令行。
 
 ### Vercel
 

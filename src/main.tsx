@@ -66,7 +66,7 @@ function App() {
   }
   return <>
     <header><div className="wrap top">
-      <a className="brand" href="#news"><img width="38" src="/logo.svg" alt=""/>GradHub</a>
+      <a className="brand" href="#news"><img width="38" src={`${import.meta.env.BASE_URL}logo.svg`} alt=""/>GradHub</a>
       <nav>{Object.entries(nav).filter(([id]) => id !== 'saved').map(([id, label]) =>
         <a href={'#' + id} aria-current={page === id ? 'page' : undefined} key={id}>{label}</a>)}</nav>
       <a className="saved" href="#saved" aria-current={page === 'saved' ? 'page' : undefined}><Star size={18}/>我的收藏{urls.length > 0 && <b>{urls.length}</b>}</a>
