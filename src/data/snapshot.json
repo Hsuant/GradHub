@@ -878,6 +878,16 @@
       "source": "https://yjsy.hunnu.edu.cn/zsks/sszk1.htm"
     },
     {
+      "unit": "org_xjtu",
+      "title": "医学部2027年推荐免试研究生招生工作实施细则",
+      "category": "推免招生",
+      "published": "2026-09-04",
+      "url": "https://medgs.xjtu.edu.cn/info/1108/15841.htm",
+      "source": "https://medgs.xjtu.edu.cn/zs/sszs.htm",
+      "deadline": "2026-09-14T18:00",
+      "checked": "2027-01-01"
+    },
+    {
       "unit": "org_bnu",
       "title": "北京师范大学各院（系）2027年推荐免试综合考核实施细则",
       "category": "推免招生",
@@ -2182,6 +2192,15 @@
       "category": "夏令营",
       "url": "https://econ.pku.edu.cn/jxxm/zsxxfb_20211202144549787517/cbcf209f9c5d4757bd4e5fb4f62d4bed.htm",
       "source": "https://econ.pku.edu.cn/jxxm/zsxxfb_20211202144549787517/"
+    },
+    {
+      "unit": "org_xjtu",
+      "title": "西安交通大学医学部2026 年(第十三届)全国优秀大学生夏令营通知",
+      "category": "夏令营",
+      "published": "2026-05-20",
+      "url": "https://medgs.xjtu.edu.cn/2026SS520.pdf",
+      "source": "https://medgs.xjtu.edu.cn/zs/sszs.htm",
+      "checked": "2027-01-01"
     },
     {
       "unit": "org_cas_ieexa",
@@ -23269,6 +23288,10 @@
       "date": "2027-01-01",
       "count": 18
     },
+    "https://amss.cas.cn/admission/": {
+      "date": "2027-01-01",
+      "count": 0
+    },
     "https://amss.cas.cn/admission/sszs/tzgg/": {
       "date": "2027-01-01",
       "count": 1
@@ -23324,8 +23347,7 @@
     },
     "https://cs.fudan.edu.cn/24753/list.htm": {
       "date": "2027-01-01",
-      "count": 2,
-      "failed": true
+      "count": 2
     },
     "https://cs.fudan.edu.cn/xyjj/list.htm": {
       "date": "2027-01-01",
@@ -23337,8 +23359,7 @@
     },
     "https://cs.nju.edu.cn/1702/list.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://cs.nju.edu.cn/2639/list.htm": {
       "date": "2027-01-01",
@@ -23351,8 +23372,7 @@
     },
     "https://cs.pku.edu.cn/zsxx/yjszs.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://cs.ustc.edu.cn/20160/list.htm": {
       "date": "2027-01-01",
@@ -23374,8 +23394,7 @@
     },
     "https://econ.pku.edu.cn/jxxm/zsxxfb_20211202144549787517/": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://econ.pku.edu.cn/szdw/zzjs/index.htm": {
       "date": "2027-01-01",
@@ -23445,8 +23464,7 @@
     },
     "https://gra.njucm.edu.cn/zsjz_7319/list.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://graduate.bfsu.edu.cn/zsxx.htm": {
       "date": "2027-01-01",
@@ -23466,8 +23484,7 @@
     },
     "https://graduate.neau.edu.cn/zsgz/zsjz.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://graduate.pumc.edu.cn/zsw/tms_xly_.htm": {
       "date": "2027-01-01",
@@ -23479,17 +23496,19 @@
     },
     "https://grs.dlmu.edu.cn/zsgz/ssyjs.htm": {
       "date": "2027-01-01",
-      "count": 3,
-      "failed": true
+      "count": 3
     },
     "https://gs.hainanu.edu.cn/yjszs.htm": {
       "date": "2027-01-01",
       "count": 2
     },
+    "https://gs.hainanu.edu.cn/yjszs/ssszs.htm": {
+      "date": "2027-01-01",
+      "count": 0
+    },
     "https://gs.hhu.edu.cn/17279/list.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://gs.tmu.edu.cn/": {
       "date": "2027-01-01",
@@ -23508,8 +23527,7 @@
     },
     "https://gszs.hust.edu.cn/": {
       "date": "2027-01-01",
-      "count": 0,
-      "failed": true
+      "count": 0
     },
     "https://him.cas.cn/yjs/zsxx/bszs/": {
       "date": "2027-01-01",
@@ -23769,6 +23787,10 @@
       "date": "2027-01-01",
       "count": 119
     },
+    "https://medgs.xjtu.edu.cn/zs/sszs.htm": {
+      "date": "2027-01-01",
+      "count": 2
+    },
     "https://microsate.cas.cn/yajsjy/zsjz/": {
       "date": "2027-01-01",
       "count": 1
@@ -23827,28 +23849,23 @@
     },
     "https://pg.njupt.edu.cn/": {
       "date": "2027-01-01",
-      "count": 0,
-      "failed": true
+      "count": 0
     },
     "https://pgs.ruc.edu.cn/bszs.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://pgs.ruc.edu.cn/bszs/sbld_hzb_1.htm": {
       "date": "2027-01-01",
-      "count": 0,
-      "failed": true
+      "count": 0
     },
     "https://pgs.ruc.edu.cn/sszs.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://pgs.ruc.edu.cn/sszs/tjms.htm": {
       "date": "2027-01-01",
-      "count": 0,
-      "failed": true
+      "count": 0
     },
     "https://psych.cas.cn/edu/zsxx/bszs/": {
       "date": "2027-01-01",
@@ -24058,13 +24075,11 @@
     },
     "https://www.cs.sdu.edu.cn/yjsjy.htm": {
       "date": "2027-01-01",
-      "count": 2,
-      "failed": true
+      "count": 2
     },
     "https://www.grad.sdu.edu.cn/": {
       "date": "2027-01-01",
-      "count": 0,
-      "failed": true
+      "count": 0
     },
     "https://www.ict.ac.cn/jssgk/jssjj/": {
       "date": "2027-01-01",
@@ -24159,13 +24174,11 @@
     },
     "https://yan.sicau.edu.cn/": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yan.sicau.edu.cn/zsks/sszs.htm": {
       "date": "2027-01-01",
-      "count": 0,
-      "failed": true
+      "count": 0
     },
     "https://yanjiusheng.bucm.edu.cn/zsjy/sszs/index.htm": {
       "date": "2027-01-01",
@@ -24189,38 +24202,31 @@
     },
     "https://yjs.cumtb.edu.cn/tzgg/yjszsbgs/sszs.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yjs.gzhmu.edu.cn/zsgz.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yjsb.shcmusic.edu.cn/2675/list.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yjsc.gxu.edu.cn/": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yjsc.gxu.edu.cn/index.htm": {
       "date": "2027-01-01",
-      "count": 0,
-      "failed": true
+      "count": 0
     },
     "https://yjsc.gxu.edu.cn/zsgz/tmszs.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yjsy.gzucm.edu.cn/zsgz1/ssszs.htm": {
       "date": "2027-01-01",
-      "count": 5,
-      "failed": true
+      "count": 5
     },
     "https://yjsy.hunnu.edu.cn/zsks/sszk1.htm": {
       "date": "2027-01-01",
@@ -24250,23 +24256,19 @@
     },
     "https://yjszs.cpu.edu.cn/": {
       "date": "2027-01-01",
-      "count": 2,
-      "failed": true
+      "count": 2
     },
     "https://yjszs.cpu.edu.cn/10875/list.htm": {
       "date": "2027-01-01",
-      "count": 2,
-      "failed": true
+      "count": 2
     },
     "https://yjszs.hfut.edu.cn/13524/list.htm": {
       "date": "2027-01-01",
-      "count": 2,
-      "failed": true
+      "count": 2
     },
     "https://yjszs.hfut.edu.cn/13533/list.htm": {
       "date": "2027-01-01",
-      "count": 2,
-      "failed": true
+      "count": 2
     },
     "https://yjszsw.sxu.edu.cn/": {
       "date": "2027-01-01",
@@ -24295,8 +24297,7 @@
     },
     "https://yz.cuc.edu.cn/": {
       "date": "2027-01-01",
-      "count": 2,
-      "failed": true
+      "count": 2
     },
     "https://yz.cuc.edu.cn/tm/list.htm": {
       "date": "2027-01-01",
@@ -24308,18 +24309,15 @@
     },
     "https://yz.jiangnan.edu.cn/sszs.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yz.neu.edu.cn/5932/list.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yz.neu.edu.cn/sszs/list.htm": {
       "date": "2027-01-01",
-      "count": 0,
-      "failed": true
+      "count": 0
     },
     "https://yz.scut.edu.cn/bszs/list.htm": {
       "date": "2027-01-01",
@@ -24338,8 +24336,7 @@
     },
     "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsList": {
       "date": "2027-01-01",
-      "count": 2,
-      "failed": true
+      "count": 2
     },
     "https://yz.swu.edu.cn/zsxx/sszs/tzgg.htm": {
       "date": "2027-01-01",
@@ -24383,13 +24380,11 @@
     },
     "https://yz.uestc.edu.cn/bszs/tzgg.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yz.upc.edu.cn/sszs/list.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yz.xjtu.edu.cn/": {
       "date": "2027-01-01",
@@ -24413,23 +24408,19 @@
     },
     "https://yz.zzu.edu.cn/": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yz.zzu.edu.cn/index.htm": {
       "date": "2027-01-01",
-      "count": 0,
-      "failed": true
+      "count": 0
     },
     "https://yzb.chd.edu.cn/2769/list.htm": {
       "date": "2027-01-01",
-      "count": 3,
-      "failed": true
+      "count": 3
     },
     "https://yzb.chd.edu.cn/2770/list.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yzb.hrbeu.edu.cn/3279/list.htm": {
       "date": "2027-01-01",
@@ -24437,28 +24428,23 @@
     },
     "https://yzb.nju.edu.cn/47863/list.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     },
     "https://yzb.nju.edu.cn/47865/list.htm": {
       "date": "2027-01-01",
-      "count": 5,
-      "failed": true
+      "count": 5
     },
     "https://yzb.nju.edu.cn/xlyxx/list.htm": {
       "date": "2027-01-01",
-      "count": 5,
-      "failed": true
+      "count": 5
     },
     "https://yzb.njupt.edu.cn/7799/list.htm": {
       "date": "2027-01-01",
-      "count": 2,
-      "failed": true
+      "count": 2
     },
     "https://yzb.njupt.edu.cn/7800/list.htm": {
       "date": "2027-01-01",
-      "count": 0,
-      "failed": true
+      "count": 0
     },
     "https://yzb.nwpu.edu.cn/new/sszs/zsgg.htm": {
       "date": "2027-01-01",
@@ -24470,8 +24456,7 @@
     },
     "https://yzb.tju.edu.cn/zsxx/bszs.htm": {
       "date": "2027-01-01",
-      "count": 1,
-      "failed": true
+      "count": 1
     }
   }
 }

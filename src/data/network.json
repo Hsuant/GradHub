@@ -331,7 +331,8 @@
         "label": "招生专业目录",
         "kind": "招生",
         "url": "https://grd.bit.edu.cn/zsgz/gatzsgz/bslc_gat/index.htm",
-        "parent": "https://grd.bit.edu.cn/zsgz/zsxx/index.htm"
+        "parent": "https://grd.bit.edu.cn/zsgz/zsxx/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生简章",
@@ -344,7 +345,8 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://grd.bit.edu.cn/zsgz/gatzsgz/tzgg_gat/index.htm",
-        "parent": "https://grd.bit.edu.cn/zsgz/zsxx/index.htm"
+        "parent": "https://grd.bit.edu.cn/zsgz/zsxx/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生工作",
@@ -393,7 +395,8 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://grd.bit.edu.cn/zsgz/tdxl/tzgg_tdxl/index.htm",
-        "parent": "https://grd.bit.edu.cn/zsgz/zsxx/index.htm"
+        "parent": "https://grd.bit.edu.cn/zsgz/zsxx/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生招生",
@@ -545,7 +548,8 @@
         "label": "招生学院",
         "kind": "招生",
         "url": "https://yanzhao.bjut.edu.cn/bmrk.htm",
-        "parent": "https://yanzhao.bjut.edu.cn/"
+        "parent": "https://yanzhao.bjut.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "硕士生报名",
@@ -610,19 +614,22 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://yanzhao.bjut.edu.cn/sszs/tzgg.htm",
-        "parent": "https://yanzhao.bjut.edu.cn/sszs.htm"
+        "parent": "https://yanzhao.bjut.edu.cn/sszs.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生目录",
         "kind": "招生",
         "url": "https://yanzhao.bjut.edu.cn/sszs/zsml.htm",
-        "parent": "https://yanzhao.bjut.edu.cn/sszs.htm"
+        "parent": "https://yanzhao.bjut.edu.cn/sszs.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生章程",
         "kind": "招生",
         "url": "https://yanzhao.bjut.edu.cn/sszs/zszc.htm",
-        "parent": "https://yanzhao.bjut.edu.cn/sszs.htm"
+        "parent": "https://yanzhao.bjut.edu.cn/sszs.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "博士",
@@ -642,7 +649,8 @@
         "label": "研招宣传",
         "kind": "招生",
         "url": "https://yanzhao.bjut.edu.cn/yzxc.htm",
-        "parent": "https://yanzhao.bjut.edu.cn/"
+        "parent": "https://yanzhao.bjut.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生学院",
@@ -775,7 +783,7 @@
         "kind": "科研平台",
         "url": "https://keyanyuan.bnu.edu.cn/",
         "parent": "https://www.bnu.edu.cn/",
-        "failed": true
+        "checked": "2027-01-01"
       },
       {
         "label": "科研队伍",
@@ -936,7 +944,7 @@
   },
   "bsu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "科学研究",
@@ -960,7 +968,8 @@
         "label": "研究生培养",
         "kind": "招生",
         "url": "https://www.bsu.edu.cn/rcpy/yjspy/954308dd004e4cfea25aaed33a28e108.htm",
-        "parent": "https://www.bsu.edu.cn/rcpy/yjspy/index.htm"
+        "parent": "https://www.bsu.edu.cn/rcpy/yjspy/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生培养",
@@ -1019,7 +1028,8 @@
         "label": "招生简章",
         "kind": "招生",
         "url": "https://zs.bsu.edu.cn/yjszsw/gats/gatszsjz/index.htm",
-        "parent": "https://zs.bsu.edu.cn/yjszsw/"
+        "parent": "https://zs.bsu.edu.cn/yjszsw/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生简章",
@@ -1032,7 +1042,8 @@
         "label": "研究生招生网",
         "kind": "招生",
         "url": "https://zs.bsu.edu.cn/yjszsw/index.htm",
-        "parent": "https://zs.bsu.edu.cn/yjszsw/tjms/msxlybm/index.htm"
+        "parent": "https://zs.bsu.edu.cn/yjszsw/tjms/msxlybm/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "硕士招生",
@@ -1065,7 +1076,7 @@
   },
   "buaa": {
     "checked": "2027-01-01",
-    "home": true,
+    "home": false,
     "links": [
       {
         "label": "博士研究生",
@@ -1167,14 +1178,14 @@
         "label": "博士招生",
         "kind": "招生",
         "url": "https://yanjiusheng.bucm.edu.cn/zsjy/bszs/index.htm",
-        "parent": "https://yanjiusheng.bucm.edu.cn/zsjy/xxjs/36703.htm",
+        "parent": "https://yanjiusheng.bucm.edu.cn/zsjy/xxjs/index.htm",
         "checked": "2027-01-01"
       },
       {
         "label": "硕士招生",
         "kind": "招生",
         "url": "https://yanjiusheng.bucm.edu.cn/zsjy/sszs/index.htm",
-        "parent": "https://yanjiusheng.bucm.edu.cn/zsjy/xxjs/36703.htm",
+        "parent": "https://yanjiusheng.bucm.edu.cn/zsjy/xxjs/index.htm",
         "checked": "2027-01-01",
         "active": true
       },
@@ -1196,14 +1207,14 @@
         "label": "招生简章",
         "kind": "招生",
         "url": "https://yanjiusheng.bucm.edu.cn/zsjy/zsjz/index.htm",
-        "parent": "https://yanjiusheng.bucm.edu.cn/zsjy/xxjs/36703.htm",
+        "parent": "https://yanjiusheng.bucm.edu.cn/zsjy/xxjs/index.htm",
         "checked": "2027-01-01"
       }
     ]
   },
   "buct": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -1216,7 +1227,8 @@
         "label": "研究生秘书",
         "kind": "招生",
         "url": "https://graduate.buct.edu.cn/1389/list.htm",
-        "parent": "https://graduate.buct.edu.cn/"
+        "parent": "https://graduate.buct.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生辅导员",
@@ -1228,7 +1240,8 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://graduate.buct.edu.cn/1392/list.htm",
-        "parent": "https://graduate.buct.edu.cn/yjszsw/list.htm"
+        "parent": "https://graduate.buct.edu.cn/yjszsw/list.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "导师介绍",
@@ -1248,8 +1261,7 @@
         "url": "https://graduate.buct.edu.cn/14025/list.htm",
         "parent": "https://graduate.buct.edu.cn/yjszsw/list.htm",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "硕士招生",
@@ -1262,7 +1274,8 @@
         "label": "博士招生",
         "kind": "招生",
         "url": "https://graduate.buct.edu.cn/14027/list.htm",
-        "parent": "https://graduate.buct.edu.cn/yjszsw/list.htm"
+        "parent": "https://graduate.buct.edu.cn/yjszsw/list.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "通知公告",
@@ -1295,8 +1308,7 @@
         "url": "https://graduate.buct.edu.cn/zsxx/list.htm",
         "parent": "https://graduate.buct.edu.cn/14025/list.htm",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "师资队伍",
@@ -1368,14 +1380,14 @@
         "kind": "招生",
         "label": "研招入口",
         "parent": "https://www.bupt.edu.cn/",
-        "failed": true
+        "checked": "2027-01-01"
       },
       {
         "label": "招生处",
         "kind": "招生",
         "url": "https://zsc.bupt.edu.cn/index.htm",
         "parent": "https://zsc.bupt.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "招生指南",
@@ -1495,6 +1507,14 @@
     "home": true,
     "links": [
       {
+        "label": "研究生招生信息网",
+        "kind": "招生",
+        "url": "https://amss.cas.cn/admission/",
+        "parent": "https://amss.cas.cn/jypy/gk/",
+        "checked": "2027-01-01",
+        "active": true
+      },
+      {
         "label": "博士招生",
         "kind": "招生",
         "url": "https://amss.cas.cn/admission/bszs/",
@@ -1540,7 +1560,8 @@
         "url": "https://amss.cas.cn/admission/sszs/tzgg/",
         "parent": "https://amss.cas.cn/admission/sszs/jzml/",
         "checked": "2027-01-01",
-        "active": true
+        "active": true,
+        "failed": false
       },
       {
         "label": "招生概况",
@@ -1580,7 +1601,8 @@
         "label": "教育培养",
         "kind": "招生",
         "url": "https://amss.cas.cn/jypy/gk/",
-        "parent": "https://amss.cas.cn/jypy/"
+        "parent": "https://amss.cas.cn/jypy/",
+        "checked": "2027-01-01"
       },
       {
         "label": "科研队伍",
@@ -1736,7 +1758,8 @@
         "label": "招生信息",
         "kind": "招生",
         "url": "https://big.cas.cn/yjs/zsxx/",
-        "parent": "https://big.cas.cn/"
+        "parent": "https://big.cas.cn/",
+        "failed": true
       },
       {
         "label": "博士招生",
@@ -1746,10 +1769,11 @@
         "checked": "2027-01-01"
       },
       {
-        "label": "招生信息",
+        "label": "硕士招生",
         "kind": "招生",
         "url": "https://big.cas.cn/yjs/zsxx/sszs/",
-        "parent": "https://big.cas.cn/yjs/zsxx/"
+        "parent": "https://big.cas.cn/",
+        "checked": "2027-01-01"
       }
     ]
   },
@@ -2146,7 +2170,8 @@
         "label": "研究生教育",
         "kind": "招生",
         "url": "https://cigit.cas.cn/yjsjy/",
-        "parent": "https://cigit.cas.cn/yjsjy/bszs/bsjz/"
+        "parent": "https://cigit.cas.cn/yjsjy/yjsgk/",
+        "failed": true
       },
       {
         "label": "博士自主招生",
@@ -2164,7 +2189,7 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://cigit.cas.cn/yjsjy/bszs/bstz/",
-        "parent": "https://cigit.cas.cn/yjsjy/bszs/bsjz/",
+        "parent": "https://cigit.cas.cn/yjsjy/yjsgk/",
         "checked": "2027-01-01"
       },
       {
@@ -2189,14 +2214,15 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://cigit.cas.cn/yjsjy/sszs/sstz/",
-        "parent": "https://cigit.cas.cn/yjsjy/bszs/bsjz/",
+        "parent": "https://cigit.cas.cn/yjsjy/yjsgk/",
         "checked": "2027-01-01"
       },
       {
-        "label": "研究生教育",
+        "label": "研究生教育概况",
         "kind": "招生",
         "url": "https://cigit.cas.cn/yjsjy/yjsgk/",
-        "parent": "https://cigit.cas.cn/yjsjy/"
+        "parent": "https://cigit.cas.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "科学研究",
@@ -2513,7 +2539,8 @@
         "label": "招生报考问题咨询",
         "kind": "招生",
         "url": "https://egi.cas.cn/yjsjy/zsxx/sszs/202403/t20240312_6965640.html",
-        "parent": "https://egi.cas.cn/yjsjy/zsxx/sszs/"
+        "parent": "https://egi.cas.cn/yjsjy/zsxx/sszs/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生信息",
@@ -2594,7 +2621,8 @@
         "label": "研究生会",
         "kind": "招生",
         "url": "https://fjirsm.cas.cn/yjsjy/yjsh/",
-        "parent": "https://fjirsm.cas.cn/yjsjy/"
+        "parent": "https://fjirsm.cas.cn/yjsjy/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生简章",
@@ -3144,7 +3172,8 @@
         "label": "招生",
         "kind": "招生",
         "url": "https://hf.cas.cn/sbpy/yjsc/gzzd_2/zs/",
-        "parent": "https://www.hf.cas.cn/sbpy/yjsc/"
+        "parent": "https://www.hf.cas.cn/sbpy/yjsc/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生",
@@ -3258,7 +3287,7 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://him.cas.cn/xwdt/tzgg/",
-        "parent": "https://him.cas.cn/zsjy/dsdw/ljrc/",
+        "parent": "https://him.cas.cn/zsjy/zsgg/",
         "checked": "2027-01-01"
       },
       {
@@ -3272,14 +3301,14 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://him.cas.cn/yjs/gk/tzgg/",
-        "parent": "https://him.cas.cn/yjs/zsxx/zsjz/",
+        "parent": "https://him.cas.cn/yjs/",
         "checked": "2027-01-01"
       },
       {
         "label": "招生信息",
         "kind": "招生",
         "url": "https://him.cas.cn/yjs/zsxx/",
-        "parent": "https://him.cas.cn/zsjy/dsdw/ljrc/"
+        "parent": "https://him.cas.cn/yjs/"
       },
       {
         "label": "博士招生",
@@ -3294,13 +3323,13 @@
         "label": "导师信息",
         "kind": "师资",
         "url": "https://him.cas.cn/yjs/zsxx/dsxx/",
-        "parent": "https://him.cas.cn/yjs/zsxx/zsjz/"
+        "parent": "https://him.cas.cn/yjs/"
       },
       {
         "label": "硕士招生",
         "kind": "招生",
         "url": "https://him.cas.cn/yjs/zsxx/sszs/",
-        "parent": "https://him.cas.cn/yjs/zsxx/zsjz/",
+        "parent": "https://him.cas.cn/yjs/",
         "checked": "2027-01-01",
         "active": true
       },
@@ -3308,8 +3337,7 @@
         "label": "招生信息",
         "kind": "招生",
         "url": "https://him.cas.cn/yjs/zsxx/zsjz/",
-        "parent": "https://him.cas.cn/yjs/zsxx/",
-        "checked": "2027-01-01"
+        "parent": "https://him.cas.cn/yjs/zsxx/"
       },
       {
         "label": "人才队伍",
@@ -3816,7 +3844,8 @@
         "label": "研究生风采展示",
         "kind": "招生",
         "url": "https://ic.cas.cn/jyc/yjsfczs/",
-        "parent": "https://ic.cas.cn/jyc/"
+        "parent": "https://ic.cas.cn/jyc/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生信息",
@@ -4415,7 +4444,7 @@
         "label": "夏令营",
         "kind": "招生",
         "url": "https://ihep.cas.cn/edu/bks/xly/",
-        "parent": "https://ihep.cas.cn/edu/yjsh/yh2027/",
+        "parent": "https://ihep.cas.cn/edu/",
         "checked": "2027-01-01",
         "active": true
       },
@@ -4442,7 +4471,7 @@
         "label": "博士研究生",
         "kind": "招生",
         "url": "https://ihep.cas.cn/edu/zs/bsyjs/",
-        "parent": "https://ihep.cas.cn/edu/yjsh/yh2027/",
+        "parent": "https://ihep.cas.cn/edu/",
         "checked": "2027-01-01"
       },
       {
@@ -4472,8 +4501,7 @@
         "url": "https://ihep.cas.cn/edu/zsxx/",
         "parent": "https://ihep.cas.cn/edu/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": false
+        "active": true
       },
       {
         "label": "人才队伍",
@@ -4858,7 +4886,7 @@
         "label": "招生服务",
         "kind": "招生",
         "url": "https://imech.cas.cn/edu/fwpt/xlysq/",
-        "parent": "https://imech.cas.cn/edu/zsjy/zs/sszsxx/zsrl/",
+        "parent": "https://imech.cas.cn/edu/",
         "failed": true
       },
       {
@@ -4871,26 +4899,27 @@
         "label": "研究生辅导员",
         "kind": "招生",
         "url": "https://imech.cas.cn/edu/xszz/fdy/",
-        "parent": "https://imech.cas.cn/edu/zsjy/zs/sszsxx/zsrl/"
+        "parent": "https://imech.cas.cn/edu/"
       },
       {
         "label": "研究生辅导员",
         "kind": "招生",
         "url": "https://imech.cas.cn/edu/xszz/fdy/lnm/",
-        "parent": "https://imech.cas.cn/edu/xszz/fdy/"
+        "parent": "https://imech.cas.cn/edu/xszz/fdy/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生党总支",
         "kind": "招生",
         "url": "https://imech.cas.cn/edu/xszz/yjsdzb/",
-        "parent": "https://imech.cas.cn/edu/zsjy/zs/sszsxx/zsrl/",
+        "parent": "https://imech.cas.cn/edu/",
         "checked": "2027-01-01"
       },
       {
         "label": "研究生会",
         "kind": "招生",
         "url": "https://imech.cas.cn/edu/xszz/yjsh/",
-        "parent": "https://imech.cas.cn/edu/zsjy/zs/sszsxx/zsrl/",
+        "parent": "https://imech.cas.cn/edu/",
         "checked": "2027-01-01"
       },
       {
@@ -4963,7 +4992,8 @@
         "url": "https://imech.cas.cn/edu/zsjy/zs/sszsxx/zsxx/",
         "parent": "https://imech.cas.cn/edu/zsjy/zs/sszsxx/zsrl/",
         "checked": "2027-01-01",
-        "active": true
+        "active": true,
+        "failed": false
       },
       {
         "label": "招生专业",
@@ -5029,7 +5059,8 @@
         "label": "招生与导师相关",
         "kind": "招生",
         "url": "https://imp.cas.cn/edu/gzyxz/gzzd_195678/zsydsxg/",
-        "parent": "https://imp.cas.cn/edu/"
+        "parent": "https://imp.cas.cn/edu/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生联合培养",
@@ -6086,7 +6117,8 @@
         "label": "硕士历年分数线",
         "kind": "招生",
         "url": "https://licp.cas.cn/sy2018/cslm2024/licpzsdt/lnfss/",
-        "parent": "https://licp.cas.cn/sy2018/cslm2024/"
+        "parent": "https://licp.cas.cn/sy2018/cslm2024/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生动态",
@@ -6312,13 +6344,15 @@
         "label": "招生用表格",
         "kind": "招生",
         "url": "https://neigae.cas.cn/yjs/xz/zs/",
-        "parent": "https://neigae.cas.cn/"
+        "parent": "https://neigae.cas.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生会",
         "kind": "招生",
         "url": "https://neigae.cas.cn/yjs/yjsh/",
-        "parent": "https://neigae.cas.cn/"
+        "parent": "https://neigae.cas.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生信息",
@@ -6749,8 +6783,7 @@
         "url": "https://niglas.cas.cn/yjsjy_165790/zs/bszs/",
         "parent": "https://niglas.cas.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": false
+        "active": true
       },
       {
         "label": "硕士招生",
@@ -7263,7 +7296,7 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://opt.cas.cn/rsjyc/tzgg/",
-        "parent": "https://opt.cas.cn/rsjyc/yjsjy/zs/zsdt/"
+        "parent": "https://opt.cas.cn/rsjyc/yjsjy/jy/jybg/"
       },
       {
         "label": "研究生通知",
@@ -7289,13 +7322,15 @@
         "label": "研究生就业报告",
         "kind": "招生",
         "url": "https://opt.cas.cn/rsjyc/yjsjy/jy/jybg/",
-        "parent": "https://opt.cas.cn/rsjyc/"
+        "parent": "https://opt.cas.cn/rsjyc/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生教育",
         "kind": "招生",
         "url": "https://opt.cas.cn/rsjyc/yjsjy/ryq/yjsjy/",
-        "parent": "https://opt.cas.cn/rsjyc/"
+        "parent": "https://opt.cas.cn/rsjyc/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生",
@@ -7633,7 +7668,8 @@
         "label": "招生",
         "kind": "招生",
         "url": "https://sari.cas.cn/gradedu/tzgg/zs/",
-        "parent": "https://sari.cas.cn/gradedu/"
+        "parent": "https://sari.cas.cn/gradedu/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生会",
@@ -7646,7 +7682,8 @@
         "label": "招生相关",
         "kind": "招生",
         "url": "https://sari.cas.cn/gradedu/xzzx/zsxg/",
-        "parent": "https://sari.cas.cn/gradedu/"
+        "parent": "https://sari.cas.cn/gradedu/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生招生",
@@ -8110,13 +8147,15 @@
         "label": "硕士招考流程",
         "kind": "招生",
         "url": "https://sia.cas.cn/zpjy/yjsjy/zs/zslc/200906/t20090630_1876686.html",
-        "parent": "https://sia.cas.cn/zpjy/yjsjy/zs/zslc/"
+        "parent": "https://sia.cas.cn/zpjy/yjsjy/zs/zslc/",
+        "checked": "2027-01-01"
       },
       {
         "label": "博士招考流程",
         "kind": "招生",
         "url": "https://sia.cas.cn/zpjy/yjsjy/zs/zslc/200906/t20090630_1877798.html",
-        "parent": "https://sia.cas.cn/zpjy/yjsjy/zs/zslc/"
+        "parent": "https://sia.cas.cn/zpjy/yjsjy/zs/zslc/",
+        "checked": "2027-01-01"
       }
     ]
   },
@@ -8283,6 +8322,12 @@
     "home": true,
     "links": [
       {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://simm.cas.cn/web/djycxwh/tzgg/",
+        "parent": "https://simm.cas.cn/web/jgsz/gljg/yjssjc/"
+      },
+      {
         "label": "生命过程小分子调控全国重点实验室",
         "kind": "实验室",
         "url": "https://simm.cas.cn/web/jgsz/gjsbjyjzx/202308/t20230814_6859212.html",
@@ -8325,6 +8370,12 @@
         "parent": "https://simm.cas.cn/web/jgsz/gljg/yjssjc/"
       },
       {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://simm.cas.cn/web/jgsz/gjsbjyjzx/xyyj/tzgg/",
+        "parent": "https://simm.cas.cn/web/jgsz/gljg/yjssjc/"
+      },
+      {
         "label": "研究生教育处",
         "kind": "招生",
         "url": "https://simm.cas.cn/web/jgsz/gljg/",
@@ -8343,6 +8394,13 @@
         "kind": "师资",
         "url": "https://simm.cas.cn/web/rcdw/",
         "parent": "https://simm.cas.cn/"
+      },
+      {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://simm.cas.cn/web/xwzx/tzgg/",
+        "parent": "https://simm.cas.cn/web/jgsz/gljg/yjssjc/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生教育",
@@ -8370,7 +8428,8 @@
         "url": "https://simm.cas.cn/web/yjsjy/tzgg/",
         "parent": "https://simm.cas.cn/web/yjsjy/zsxx/",
         "checked": "2027-01-01",
-        "active": true
+        "active": true,
+        "failed": false
       },
       {
         "label": "研究生会",
@@ -8594,14 +8653,14 @@
         "label": "博士招生",
         "kind": "招生",
         "url": "https://www.sinap.cas.cn/yjsjynew/zsjz/bszs_177903/",
-        "parent": "https://www.sinap.cas.cn/yjsjynew/yjsh/yjshjg/",
+        "parent": "https://www.sinap.cas.cn/yjsjynew/",
         "checked": "2027-01-01"
       },
       {
         "label": "硕士招生",
         "kind": "招生",
         "url": "https://www.sinap.cas.cn/yjsjynew/zsjz/sszs_177904/",
-        "parent": "https://www.sinap.cas.cn/yjsjynew/yjsh/yjshjg/",
+        "parent": "https://www.sinap.cas.cn/yjsjynew/",
         "checked": "2027-01-01",
         "active": true
       },
@@ -9042,7 +9101,8 @@
         "url": "https://tib.cas.cn/yjsjy/tzgg/",
         "parent": "https://tib.cas.cn/jgsz/gltx/202410/t20241031_7412317.html",
         "checked": "2027-01-01",
-        "active": true
+        "active": true,
+        "failed": false
       },
       {
         "label": "研究生之窗",
@@ -9356,7 +9416,8 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://xao.cas.cn/xwdt/tzgg/",
-        "parent": "https://xao.cas.cn/xwdt/zs/"
+        "parent": "https://xao.cas.cn/xwdt/zs/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生",
@@ -9483,7 +9544,8 @@
         "label": "研究生会历届成员",
         "kind": "招生",
         "url": "https://xjipc.cas.cn/yjs/xysh/yjshljcy/",
-        "parent": "https://xjipc.cas.cn/yjs/"
+        "parent": "https://xjipc.cas.cn/yjs/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生会职能简介",
@@ -9503,7 +9565,14 @@
         "label": "招生",
         "kind": "招生",
         "url": "https://xjipc.cas.cn/yjs/xzzx/zs/",
-        "parent": "https://xjipc.cas.cn/yjs/"
+        "parent": "https://xjipc.cas.cn/yjs/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "研究生思想政治品德考核表",
+        "kind": "招生",
+        "url": "https://xjipc.cas.cn/yjs/xzzx/zs/202410/t20241008_7394686.html",
+        "parent": "https://xjipc.cas.cn/yjs/xzzx/zs/"
       },
       {
         "label": "招生",
@@ -9790,7 +9859,7 @@
         "kind": "招生",
         "label": "研招入口",
         "parent": "https://www.cau.edu.cn/",
-        "failed": true
+        "checked": "2027-01-01"
       }
     ]
   },
@@ -9801,7 +9870,7 @@
   },
   "ccnu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -9945,7 +10014,8 @@
         "label": "研究生论文写作规范",
         "kind": "招生",
         "url": "https://yjsb.cfau.edu.cn/col43/col466/4098.htm",
-        "parent": "https://yjsb.cfau.edu.cn/col43/col466/index.htm"
+        "parent": "https://yjsb.cfau.edu.cn/col43/col466/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生论文答辩海报模板",
@@ -9979,7 +10049,8 @@
         "label": "博士论文写作规范模板及注释体例要求",
         "kind": "招生",
         "url": "https://yjsb.cfau.edu.cn/col43/col467/4110.htm",
-        "parent": "https://yjsb.cfau.edu.cn/col43/col467/index.htm"
+        "parent": "https://yjsb.cfau.edu.cn/col43/col467/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生论文答辩海报",
@@ -10004,7 +10075,7 @@
   },
   "chd": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -10014,37 +10085,18 @@
         "checked": "2027-01-01"
       },
       {
-        "label": "研究生院、研究生工作部党支部开展“服务国家重大战略引领学校事业高质量发展”主题党日活动",
-        "kind": "招生",
-        "url": "https://graduate.chd.edu.cn/2026/1031/c10006a263331/page.htm",
-        "parent": "https://graduate.chd.edu.cn/",
-        "checked": "2027-01-01"
-      },
-      {
-        "label": "研究生院、研究生工作部党支部赴照金开展主题党日活动",
-        "kind": "招生",
-        "url": "https://graduate.chd.edu.cn/2026/1106/c10006a263483/page.htm",
-        "parent": "https://graduate.chd.edu.cn/",
-        "checked": "2027-01-01"
-      },
-      {
-        "label": "研究生院、研究生工作部党支部与研究生党支部书记代表赴红色教育基地开展实地研学",
-        "kind": "招生",
-        "url": "https://graduate.chd.edu.cn/2026/1106/c10006a263484/page.htm",
-        "parent": "https://graduate.chd.edu.cn/",
-        "checked": "2027-01-01"
-      },
-      {
         "label": "科学研究",
         "kind": "科研平台",
         "url": "https://www.chd.edu.cn/kxyj/kygk.htm",
-        "parent": "https://www.chd.edu.cn/"
+        "parent": "https://www.chd.edu.cn/",
+        "failed": true
       },
       {
         "label": "科研平台",
         "kind": "科研平台",
         "url": "https://www.chd.edu.cn/kxyj/kypt.htm",
-        "parent": "https://www.chd.edu.cn/"
+        "parent": "https://www.chd.edu.cn/",
+        "failed": true
       },
       {
         "label": "师资力量",
@@ -10060,13 +10112,19 @@
         "checked": "2027-01-01"
       },
       {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://yzb.chd.edu.cn/2768/list.htm",
+        "parent": "https://yzb.chd.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
         "label": "硕士招生",
         "kind": "招生",
         "url": "https://yzb.chd.edu.cn/2769/list.htm",
         "parent": "https://yzb.chd.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "博士招生",
@@ -10074,8 +10132,7 @@
         "url": "https://yzb.chd.edu.cn/2770/list.htm",
         "parent": "https://yzb.chd.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       }
     ]
   },
@@ -10605,7 +10662,7 @@
   },
   "cuc": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -10635,27 +10692,29 @@
         "label": "科研机构",
         "kind": "科研平台",
         "url": "https://www.cuc.edu.cn/10025/list.htm",
-        "parent": "https://www.cuc.edu.cn/"
+        "parent": "https://www.cuc.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "人才培养",
         "kind": "招生",
         "url": "https://www.cuc.edu.cn/9998/list.htm",
         "parent": "https://www.cuc.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "科学研究",
         "kind": "科研平台",
         "url": "https://www.cuc.edu.cn/9999/list.htm",
-        "parent": "https://www.cuc.edu.cn/"
+        "parent": "https://www.cuc.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生就业",
         "kind": "招生",
         "url": "https://www.cuc.edu.cn/zsjy/list.htm",
         "parent": "https://www.cuc.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "研究生招生",
@@ -10713,7 +10772,7 @@
         "parent": "https://yz.cuc.edu.cn/",
         "checked": "2027-01-01",
         "active": true,
-        "failed": true
+        "failed": false
       },
       {
         "label": "招生简章",
@@ -10872,14 +10931,14 @@
   },
   "cug": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
         "kind": "招生",
         "url": "https://graduate.cug.edu.cn/",
         "parent": "https://www.cug.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "研究生服务专区",
@@ -10968,13 +11027,15 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://www.cug.edu.cn/index/tzgg.htm",
-        "parent": "https://www.cug.edu.cn/zsjy.htm"
+        "parent": "https://www.cug.edu.cn/zsjy.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "科学研究",
         "kind": "科研平台",
         "url": "https://www.cug.edu.cn/kxyj1.htm",
-        "parent": "https://www.cug.edu.cn/"
+        "parent": "https://www.cug.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "师资队伍",
@@ -11112,7 +11173,7 @@
   },
   "cumt": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "导师队伍",
@@ -11130,13 +11191,15 @@
         "label": "研究生答辩信息公告",
         "kind": "招生",
         "url": "https://gms.cumt.edu.cn/adm/dbsqgl/dbapgs/open",
-        "parent": "https://gs.cumt.edu.cn/"
+        "parent": "https://gs.cumt.edu.cn/",
+        "failed": true
       },
       {
         "label": "研究生开题信息公告",
         "kind": "招生",
         "url": "https://gms.cumt.edu.cn/adm/pygl/ktbgpygl/ktgs/open",
-        "parent": "https://gs.cumt.edu.cn/"
+        "parent": "https://gs.cumt.edu.cn/",
+        "failed": true
       },
       {
         "label": "研究生院",
@@ -11166,10 +11229,30 @@
         "parent": "https://gs.cumt.edu.cn/"
       },
       {
+        "label": "导师队伍",
+        "kind": "师资",
+        "url": "https://gs.cumt.edu.cn/index/dsdw.htm",
+        "parent": "https://gs.cumt.edu.cn/index/yjsjyzywjgf.htm"
+      },
+      {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://gs.cumt.edu.cn/index/tzgg.htm",
+        "parent": "https://gs.cumt.edu.cn/index/yjsjyzywjgf.htm",
+        "checked": "2027-01-01"
+      },
+      {
         "label": "研究生教育重要文件规范",
         "kind": "招生",
         "url": "https://gs.cumt.edu.cn/index/yjsjyzywjgf.htm",
-        "parent": "https://gs.cumt.edu.cn/"
+        "parent": "https://gs.cumt.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "招生录取",
+        "kind": "招生",
+        "url": "https://gs.cumt.edu.cn/index/zslq.htm",
+        "parent": "https://gs.cumt.edu.cn/index/yjsjyzywjgf.htm"
       },
       {
         "label": "研究生入学考试体检表、思想政治考察表、同意以定向就业方式攻读硕士研究生的证明",
@@ -11178,22 +11261,18 @@
         "parent": "https://gs.cumt.edu.cn/bgxz/zslbgxz.htm"
       },
       {
-        "label": "研究生院党支部开展换届选举工作",
-        "kind": "招生",
-        "url": "https://gs.cumt.edu.cn/info/1051/4499.htm",
-        "parent": "https://gs.cumt.edu.cn/"
-      },
-      {
         "label": "研究生院开展导师专题培训会",
         "kind": "招生",
         "url": "https://gs.cumt.edu.cn/info/1051/4529.htm",
-        "parent": "https://gs.cumt.edu.cn/"
+        "parent": "https://gs.cumt.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生院赴力学与土木工程学院开展导学关系工作专题调研",
         "kind": "招生",
         "url": "https://gs.cumt.edu.cn/info/1052/4474.htm",
-        "parent": "https://gs.cumt.edu.cn/"
+        "parent": "https://gs.cumt.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "专任教师",
@@ -11295,7 +11374,7 @@
   },
   "cumtb": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "博士招生报名",
@@ -11343,7 +11422,8 @@
         "label": "招生就业",
         "kind": "招生",
         "url": "https://www.cumtb.edu.cn/zsjy.htm",
-        "parent": "https://www.cumtb.edu.cn/"
+        "parent": "https://www.cumtb.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生教育",
@@ -11391,7 +11471,7 @@
         "parent": "https://yjs.cumtb.edu.cn/",
         "checked": "2027-01-01",
         "active": true,
-        "failed": true
+        "failed": false
       },
       {
         "label": "导师队伍",
@@ -11412,8 +11492,7 @@
         "url": "https://yz.cumtb.edu.cn/",
         "parent": "https://www.cumtb.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "硕士招生",
@@ -11446,13 +11525,34 @@
         "label": "博士招生",
         "kind": "招生",
         "url": "https://yz.cumtb.edu.cn/index/newslist.html?type=2",
-        "parent": "https://yz.cumtb.edu.cn/"
+        "parent": "https://yz.cumtb.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "招生简章",
+        "kind": "招生",
+        "url": "https://yz.cumtb.edu.cn/index/newslist.html?type=2&class_id=158",
+        "parent": "https://yz.cumtb.edu.cn/index/newslist.html?type=2"
+      },
+      {
+        "label": "推荐免试",
+        "kind": "招生",
+        "url": "https://yz.cumtb.edu.cn/index/newslist.html?type=2&class_id=160",
+        "parent": "https://yz.cumtb.edu.cn/index/newslist.html?type=2",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://yz.cumtb.edu.cn/index/newslist.html?type=2&class_id=194",
+        "parent": "https://yz.cumtb.edu.cn/index/newslist.html?type=2"
       },
       {
         "label": "招生导航",
         "kind": "招生",
         "url": "https://yz.cumtb.edu.cn/index/video.html",
-        "parent": "https://yz.cumtb.edu.cn/"
+        "parent": "https://yz.cumtb.edu.cn/",
+        "checked": "2027-01-01"
       }
     ]
   },
@@ -11628,7 +11728,7 @@
   },
   "dhu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -11736,13 +11836,15 @@
         "label": "博士招生",
         "kind": "招生",
         "url": "https://yjszs.dhu.edu.cn/bsxylxfs/list.htm",
-        "parent": "https://yjszs.dhu.edu.cn/"
+        "parent": "https://yjszs.dhu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研招办",
         "kind": "招生",
         "url": "https://yjszs.dhu.edu.cn/dhyzblxfs/list.htm",
-        "parent": "https://yjszs.dhu.edu.cn/"
+        "parent": "https://yjszs.dhu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "硕士招生",
@@ -11769,7 +11871,7 @@
   },
   "dlmu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -11797,8 +11899,7 @@
         "url": "https://grs.dlmu.edu.cn/zsgz/ssyjs.htm",
         "parent": "https://grs.dlmu.edu.cn/zsgz/bsyjs.htm",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "科学研究",
@@ -11813,25 +11914,19 @@
         "url": "https://yjs.dlmu.edu.cn/",
         "parent": "https://grs.dlmu.edu.cn/",
         "failed": true
-      },
-      {
-        "label": "博士生答辩公告及成果公示",
-        "kind": "招生",
-        "url": "https://yjs.dlmu.edu.cn/gsapp/sys/dbglappv4/dbgs/index.do",
-        "parent": "https://grs.dlmu.edu.cn/",
-        "failed": true
       }
     ]
   },
   "dlut": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "硕士答辩公告",
         "kind": "招生",
         "url": "https://dutgs.dlut.edu.cn/gmis/xw/dbggssgs.aspx",
-        "parent": "https://gs.dlut.edu.cn/"
+        "parent": "https://gs.dlut.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "师资概况",
@@ -11851,7 +11946,7 @@
         "kind": "招生",
         "url": "https://gs.dlut.edu.cn/yjspy/pygcguan_li/zytz.htm",
         "parent": "https://gs.dlut.edu.cn/yjszs.htm",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "研究生招生",
@@ -11933,7 +12028,15 @@
         "label": "研究生院（卓工学院）召开新学期全体会议",
         "kind": "招生",
         "url": "https://news.dlut.edu.cn/info/1026/136255.htm",
-        "parent": "https://gs.dlut.edu.cn/"
+        "parent": "https://gs.dlut.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "人才培养",
+        "kind": "招生",
+        "url": "https://news.dlut.edu.cn/rcpy.htm",
+        "parent": "https://news.dlut.edu.cn/info/1026/136255.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生招生",
@@ -12602,7 +12705,7 @@
   },
   "fzu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "学院设置",
@@ -12693,7 +12796,7 @@
   },
   "gzhmu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "师资队伍",
@@ -12750,13 +12853,15 @@
         "label": "研究生院党委林超明书记讲授党课",
         "kind": "招生",
         "url": "https://yjs.gzhmu.edu.cn/info/1009/7425.htm",
-        "parent": "https://yjs.gzhmu.edu.cn/"
+        "parent": "https://yjs.gzhmu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生因办理事务进出番禺或越秀校区申请表",
         "kind": "招生",
         "url": "https://yjs.gzhmu.edu.cn/info/1011/8772.htm",
-        "parent": "https://yjs.gzhmu.edu.cn/"
+        "parent": "https://yjs.gzhmu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生招生简介",
@@ -12778,8 +12883,7 @@
         "url": "https://yjs.gzhmu.edu.cn/zsgz.htm",
         "parent": "https://www.gzhmu.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "招生就业",
@@ -12792,7 +12896,7 @@
   },
   "gzu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "通知公告",
@@ -12813,7 +12917,7 @@
         "kind": "招生",
         "url": "https://gs.gzu.edu.cn/sszs/list.htm",
         "parent": "https://gs.gzu.edu.cn/zsgz/list.htm",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "研究生院概况",
@@ -12891,7 +12995,7 @@
   },
   "gzucm": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生院赴茂名、湛江研究生培养单位调研交流",
@@ -12911,7 +13015,8 @@
         "label": "科学研究",
         "kind": "科研平台",
         "url": "https://www.gzucm.edu.cn/kxyj1/kydt.htm",
-        "parent": "https://www.gzucm.edu.cn/"
+        "parent": "https://www.gzucm.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生就业",
@@ -12953,8 +13058,7 @@
         "url": "https://yjsy.gzucm.edu.cn/zsgz1/ssszs.htm",
         "parent": "https://yjsy.gzucm.edu.cn/zsgz1.htm",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       }
     ]
   },
@@ -12993,7 +13097,8 @@
         "label": "研究生培养",
         "kind": "招生",
         "url": "https://gs.hainanu.edu.cn/yjspy.htm",
-        "parent": "https://gs.hainanu.edu.cn/"
+        "parent": "https://gs.hainanu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "通知公告",
@@ -13014,7 +13119,8 @@
         "label": "博士生招生",
         "kind": "招生",
         "url": "https://gs.hainanu.edu.cn/yjszs/bsszs.htm",
-        "parent": "https://gs.hainanu.edu.cn/"
+        "parent": "https://gs.hainanu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "博士招生简章",
@@ -13034,7 +13140,9 @@
         "label": "硕士生招生",
         "kind": "招生",
         "url": "https://gs.hainanu.edu.cn/yjszs/ssszs.htm",
-        "parent": "https://gs.hainanu.edu.cn/"
+        "parent": "https://gs.hainanu.edu.cn/",
+        "checked": "2027-01-01",
+        "active": true
       },
       {
         "label": "研究生教育",
@@ -13073,7 +13181,7 @@
   },
   "hebut": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "院系设置",
@@ -13143,19 +13251,22 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://yjs.hebut.edu.cn/pygz/tzgg1/index.htm",
-        "parent": "https://yjs.hebut.edu.cn/zsgz/index.htm"
+        "parent": "https://yjs.hebut.edu.cn/zsgz/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生关键培养环节公告",
         "kind": "招生",
         "url": "https://yjs.hebut.edu.cn/pygz/yjsgjpyhjgg/index.htm",
-        "parent": "https://yjs.hebut.edu.cn/zsgz/index.htm"
+        "parent": "https://yjs.hebut.edu.cn/zsgz/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "人才培养",
         "kind": "招生",
         "url": "https://yjs.hebut.edu.cn/tzgg3_c195c19e30f943e7a6147bc3d62aa2fd/rcpy/index.htm",
-        "parent": "https://yjs.hebut.edu.cn/zsgz/index.htm"
+        "parent": "https://yjs.hebut.edu.cn/zsgz/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "师资队伍",
@@ -13174,7 +13285,8 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://yjs.hebut.edu.cn/xwgz/tzgg2/index.htm",
-        "parent": "https://yjs.hebut.edu.cn/zsgz/index.htm"
+        "parent": "https://yjs.hebut.edu.cn/zsgz/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "导师信息",
@@ -13225,7 +13337,8 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://yjs.hebut.edu.cn/zsgz/ssyjszszl/tzgg3_0/index.htm",
-        "parent": "https://yjs.hebut.edu.cn/zsgz/index.htm"
+        "parent": "https://yjs.hebut.edu.cn/zsgz/index.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生目录",
@@ -13405,7 +13518,7 @@
   },
   "hfut": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "招生就业",
@@ -13488,8 +13601,7 @@
         "url": "https://yjszs.hfut.edu.cn/13524/list.htm",
         "parent": "https://yjszs.hfut.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "博士招生",
@@ -13502,7 +13614,8 @@
         "label": "招生动态",
         "kind": "招生",
         "url": "https://yjszs.hfut.edu.cn/13526/list.htm",
-        "parent": "https://yjszs.hfut.edu.cn/"
+        "parent": "https://yjszs.hfut.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "硕士招生",
@@ -13510,26 +13623,21 @@
         "url": "https://yjszs.hfut.edu.cn/13533/list.htm",
         "parent": "https://yjszs.hfut.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "博士招生",
         "kind": "招生",
         "url": "https://yjszs.hfut.edu.cn/13535/list.htm",
-        "parent": "https://yjszs.hfut.edu.cn/"
-      },
-      {
-        "label": "研招办联系方式",
-        "kind": "招生",
-        "url": "https://yjszs.hfut.edu.cn/13540/list.htm",
-        "parent": "https://yjszs.hfut.edu.cn/"
+        "parent": "https://yjszs.hfut.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "博士招生目录查询",
         "kind": "招生",
         "url": "https://yzbm.hfut.edu.cn/zsml/bszsml/index/2026",
-        "parent": "https://yjszs.hfut.edu.cn/"
+        "parent": "https://yjszs.hfut.edu.cn/",
+        "failed": true
       },
       {
         "label": "硕士招生目录查询",
@@ -13647,32 +13755,122 @@
         "label": "研究生课程查询",
         "kind": "招生",
         "url": "https://gcourse.hit.edu.cn/xwpm/queryFour/four",
-        "parent": "https://hitgs.hit.edu.cn/"
+        "parent": "https://hitgs.hit.edu.cn/",
+        "failed": true
       },
       {
         "label": "研究生教育",
         "kind": "招生",
         "url": "https://hitgs.hit.edu.cn/",
         "parent": "https://www.hit.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "研究生教育发展动态",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/14108/list.htm",
+        "parent": "https://hitgs.hit.edu.cn/2087/list.htm",
         "failed": true
+      },
+      {
+        "label": "研究生课程建设",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/14110/list.htm",
+        "parent": "https://hitgs.hit.edu.cn/2087/list.htm",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "研究生教材建设",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/14111/list.htm",
+        "parent": "https://hitgs.hit.edu.cn/2087/list.htm",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "研究生师资队伍",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/14112/list.htm",
+        "parent": "https://hitgs.hit.edu.cn/2087/list.htm",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "研究生请假销假",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/2015/0514/c17354a318094/page.htm",
+        "parent": "https://hitgs.hit.edu.cn/2087/list.htm"
+      },
+      {
+        "label": "研究生新生绿色通道相关表格",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/2016/0727/c17354a330017/page.htm",
+        "parent": "https://hitgs.hit.edu.cn/2087/list.htm"
+      },
+      {
+        "label": "研究生新生绿色通道相关表格",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/2016/0727/c17442a330017/page.htm",
+        "parent": "https://hitgs.hit.edu.cn/2100/list.htm"
+      },
+      {
+        "label": "研究生放弃入学资格确认表",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/2024/0226/c17354a338773/page.htm",
+        "parent": "https://hitgs.hit.edu.cn/2087/list.htm",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "研究生放弃入学资格确认表",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/2024/0226/c17442a338773/page.htm",
+        "parent": "https://hitgs.hit.edu.cn/2100/list.htm"
       },
       {
         "label": "硕士研究生",
         "kind": "招生",
         "url": "https://hitgs.hit.edu.cn/2087/list.htm",
-        "parent": "https://hitgs.hit.edu.cn/"
+        "parent": "https://hitgs.hit.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "博士研究生",
         "kind": "招生",
         "url": "https://hitgs.hit.edu.cn/2100/list.htm",
-        "parent": "https://hitgs.hit.edu.cn/"
+        "parent": "https://hitgs.hit.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/2142/list.htm",
+        "parent": "https://hitgs.hit.edu.cn/2087/list.htm",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/2199/list.htm",
+        "parent": "https://hitgs.hit.edu.cn/2100/list.htm"
+      },
+      {
+        "label": "研究生教育动态",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/wxwyjsjydt/list.htm",
+        "parent": "https://hitgs.hit.edu.cn/2087/list.htm",
+        "failed": true
+      },
+      {
+        "label": "研究生杰出人才培养计划项目",
+        "kind": "招生",
+        "url": "https://hitgs.hit.edu.cn/yjsjcrcpyjhxm/list.htm",
+        "parent": "https://hitgs.hit.edu.cn/2087/list.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生教育发展&成果展示",
         "kind": "招生",
         "url": "https://hitgs.hit.edu.cn/yjsjycgzs/list.htm",
-        "parent": "https://hitgs.hit.edu.cn/"
+        "parent": "https://hitgs.hit.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "硕士通知书邮寄地址采集",
@@ -13774,7 +13972,8 @@
         "label": "博士生答辩公告",
         "kind": "招生",
         "url": "https://yjs.hit.edu.cn/zhxy-yjsxxjs/yjsxxjs_common/bsxwlwdbgg",
-        "parent": "https://hitgs.hit.edu.cn/"
+        "parent": "https://hitgs.hit.edu.cn/",
+        "failed": true
       },
       {
         "label": "研究生招生",
@@ -14016,7 +14215,7 @@
   },
   "hrbeu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "科学研究",
@@ -14035,7 +14234,7 @@
         "kind": "招生",
         "url": "https://www.hrbeu.edu.cn/rcpy1.htm",
         "parent": "https://www.hrbeu.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "师资队伍",
@@ -14119,7 +14318,8 @@
         "label": "博士招生",
         "kind": "招生",
         "url": "https://yzb.hrbeu.edu.cn/3275/list.htm",
-        "parent": "https://yzb.hrbeu.edu.cn/"
+        "parent": "https://yzb.hrbeu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生简章",
@@ -14134,20 +14334,21 @@
         "url": "https://yzb.hrbeu.edu.cn/3279/list.htm",
         "parent": "https://yzb.hrbeu.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "硕士考场查询",
         "kind": "招生",
         "url": "https://yzb.hrbeu.edu.cn/3284/list.htm",
-        "parent": "https://yzb.hrbeu.edu.cn/"
+        "parent": "https://yzb.hrbeu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "博士网上报名",
         "kind": "招生",
         "url": "https://yzb.hrbeu.edu.cn/3287/list.htm",
-        "parent": "https://yzb.hrbeu.edu.cn/"
+        "parent": "https://yzb.hrbeu.edu.cn/",
+        "checked": "2027-01-01"
       }
     ]
   },
@@ -14540,7 +14741,7 @@
   },
   "imu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "内蒙古自治区无线网络与移动计算重点实验室",
@@ -14856,7 +15057,7 @@
   },
   "jlu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "师资队伍",
@@ -14900,7 +15101,8 @@
         "label": "研究生服务平台",
         "kind": "招生",
         "url": "https://yjs.jlu.edu.cn/",
-        "parent": "https://yjsy.jlu.edu.cn/"
+        "parent": "https://yjsy.jlu.edu.cn/",
+        "failed": true
       },
       {
         "label": "研究生教育",
@@ -14965,7 +15167,7 @@
         "kind": "招生",
         "label": "研招入口",
         "parent": "https://www.jlu.edu.cn/",
-        "failed": true
+        "checked": "2027-01-01"
       },
       {
         "label": "博士招生",
@@ -15032,7 +15234,7 @@
   },
   "lnu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生招生",
@@ -15099,7 +15301,7 @@
   },
   "muc": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "科学研究",
@@ -15153,7 +15355,7 @@
   },
   "nankai": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -15192,7 +15394,7 @@
         "kind": "招生",
         "label": "研招入口",
         "parent": "https://www.nankai.edu.cn/",
-        "failed": true
+        "checked": "2027-01-01"
       },
       {
         "label": "博士招生",
@@ -15205,13 +15407,15 @@
         "label": "硕士",
         "kind": "招生",
         "url": "https://yzb.nankai.edu.cn/2567/list.htm",
-        "parent": "https://yzb.nankai.edu.cn/2583/list.htm"
+        "parent": "https://yzb.nankai.edu.cn/2583/list.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "博士",
         "kind": "招生",
         "url": "https://yzb.nankai.edu.cn/2568/list.htm",
-        "parent": "https://yzb.nankai.edu.cn/2962/list.htm"
+        "parent": "https://yzb.nankai.edu.cn/2962/list.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生简章",
@@ -15315,7 +15519,7 @@
         "kind": "科研平台",
         "url": "https://www.nbu.edu.cn/kxyj/kyjg.htm",
         "parent": "https://www.nbu.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "师资队伍",
@@ -15328,7 +15532,7 @@
         "kind": "科研平台",
         "url": "https://www.nbu.edu.cn/xxjg/yjjg.htm",
         "parent": "https://www.nbu.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       }
     ]
   },
@@ -15340,7 +15544,8 @@
         "label": "研究生院(保定)",
         "kind": "招生",
         "url": "https://gs.ncepu.edu.cn/",
-        "parent": "https://yjsy.ncepu.edu.cn/"
+        "parent": "https://yjsy.ncepu.edu.cn/",
+        "failed": true
       },
       {
         "label": "科学研究",
@@ -15452,7 +15657,7 @@
   },
   "ncu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "招生简章",
@@ -15509,7 +15714,8 @@
         "label": "研究生教育",
         "kind": "招生",
         "url": "https://www.ncu.edu.cn/rcpy/yjsjy.htm",
-        "parent": "https://www.ncu.edu.cn/"
+        "parent": "https://www.ncu.edu.cn/",
+        "failed": true
       },
       {
         "label": "学院设置",
@@ -15580,8 +15786,7 @@
         "url": "https://yjsy.ncu.edu.cn/zsgz/sszs.htm",
         "parent": "https://www.ncu.edu.cn/zsjy/yjszs.htm",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "推免工作",
@@ -15613,7 +15818,7 @@
   },
   "neau": {
     "checked": "2027-01-01",
-    "home": true,
+    "home": false,
     "links": [
       {
         "label": "农业部鸡遗传育种重点实验室",
@@ -15733,14 +15938,14 @@
   },
   "nefu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
         "kind": "招生",
         "url": "https://gra.nefu.edu.cn/",
         "parent": "https://www.nefu.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "导师队伍建设",
@@ -15782,7 +15987,8 @@
         "label": "科研机构",
         "kind": "科研平台",
         "url": "https://www.nefu.edu.cn/kxyj/kyjg.htm",
-        "parent": "https://www.nefu.edu.cn/"
+        "parent": "https://www.nefu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "师资队伍",
@@ -15795,7 +16001,7 @@
         "kind": "招生",
         "url": "https://yz.nefu.edu.cn/",
         "parent": "https://www.nefu.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "博士生招生",
@@ -15872,7 +16078,7 @@
         "kind": "招生",
         "url": "https://zhaosheng.nefu.edu.cn/",
         "parent": "https://www.nefu.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "人才培养",
@@ -15957,7 +16163,7 @@
         "kind": "招生",
         "url": "https://yjsy.nenu.edu.cn/jgjj/yjsyjj.htm",
         "parent": "https://yjsy.nenu.edu.cn/",
-        "failed": true
+        "checked": "2027-01-01"
       },
       {
         "label": "招生",
@@ -16003,7 +16209,7 @@
   },
   "neu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "深部金属矿智能开采与装备全国重点实验室",
@@ -16075,8 +16281,7 @@
         "url": "https://yz.neu.edu.cn/5932/list.htm",
         "parent": "https://yz.neu.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "硕士简章",
@@ -16112,8 +16317,7 @@
         "url": "https://yz.neu.edu.cn/sszs/list.htm",
         "parent": "https://yz.neu.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "研究生院",
@@ -16495,7 +16699,7 @@
   },
   "nju": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生",
@@ -16566,8 +16770,7 @@
         "url": "https://yzb.nju.edu.cn/47863/list.htm",
         "parent": "https://yzb.nju.edu.cn/47831/list.htm",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "博士最新通知",
@@ -16575,8 +16778,7 @@
         "url": "https://yzb.nju.edu.cn/47865/list.htm",
         "parent": "https://yzb.nju.edu.cn/47831/list.htm",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "导师信息",
@@ -16597,21 +16799,20 @@
         "url": "https://yzb.nju.edu.cn/xlyxx/list.htm",
         "parent": "https://yzb.nju.edu.cn/47831/list.htm",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       }
     ]
   },
   "njucm": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
         "kind": "招生",
         "url": "https://gra.njucm.edu.cn/",
         "parent": "https://www.njucm.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "研究生政审办理流程",
@@ -16655,14 +16856,14 @@
         "kind": "招生",
         "url": "https://gra.njucm.edu.cn/2902/list.htm",
         "parent": "https://www.njucm.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "研究生就业",
         "kind": "招生",
         "url": "https://gra.njucm.edu.cn/4534/list.htm",
         "parent": "https://www.njucm.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "导师队伍Constructionofmentorteam",
@@ -16689,7 +16890,7 @@
         "parent": "https://gra.njucm.edu.cn/2902/list.htm",
         "checked": "2027-01-01",
         "active": true,
-        "failed": true
+        "failed": false
       },
       {
         "label": "招生简章目录",
@@ -16721,7 +16922,7 @@
   },
   "njupt": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生",
@@ -16730,7 +16931,7 @@
         "parent": "https://www.njupt.edu.cn/",
         "checked": "2027-01-01",
         "active": true,
-        "failed": true
+        "failed": false
       },
       {
         "label": "硕士",
@@ -16794,8 +16995,7 @@
         "url": "https://yzb.njupt.edu.cn/7799/list.htm",
         "parent": "https://yzb.njupt.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "推免生",
@@ -16803,8 +17003,7 @@
         "url": "https://yzb.njupt.edu.cn/7800/list.htm",
         "parent": "https://yzb.njupt.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "博士招生",
@@ -16824,31 +17023,36 @@
         "label": "硕士历年报录情况",
         "kind": "招生",
         "url": "https://yzb.njupt.edu.cn/7813/list.htm",
-        "parent": "https://yzb.njupt.edu.cn/"
+        "parent": "https://yzb.njupt.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "硕士历年复试分数线",
         "kind": "招生",
         "url": "https://yzb.njupt.edu.cn/7814/list.htm",
-        "parent": "https://yzb.njupt.edu.cn/"
+        "parent": "https://yzb.njupt.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生学院",
         "kind": "招生",
         "url": "https://yzb.njupt.edu.cn/7816/list.htm",
-        "parent": "https://yzb.njupt.edu.cn/"
+        "parent": "https://yzb.njupt.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "博士历年报录情况",
         "kind": "招生",
         "url": "https://yzb.njupt.edu.cn/bslnbkwlqqk/list.htm",
-        "parent": "https://yzb.njupt.edu.cn/"
+        "parent": "https://yzb.njupt.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "博士信息公开",
         "kind": "招生",
         "url": "https://yzb.njupt.edu.cn/bsxxgk/list.htm",
-        "parent": "https://yzb.njupt.edu.cn/"
+        "parent": "https://yzb.njupt.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生",
@@ -16860,7 +17064,8 @@
         "label": "硕士信息公开",
         "kind": "招生",
         "url": "https://yzb.njupt.edu.cn/ssxxgk/list.htm",
-        "parent": "https://yzb.njupt.edu.cn/"
+        "parent": "https://yzb.njupt.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "硕士初试成绩查分",
@@ -17130,7 +17335,7 @@
         "kind": "招生",
         "url": "https://gs.nwpu.edu.cn/",
         "parent": "https://www.nwpu.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "博士研究生",
@@ -17314,7 +17519,7 @@
   },
   "nwsuaf": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "科学研究",
@@ -17328,7 +17533,7 @@
         "kind": "招生",
         "url": "https://www.nwsuaf.edu.cn/rcpy/index.htm",
         "parent": "https://www.nwsuaf.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "招生就业",
@@ -17530,7 +17735,7 @@
   },
   "ouc": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生培养",
@@ -17606,7 +17811,7 @@
         "kind": "科研平台",
         "url": "https://www.ouc.edu.cn/31805/list.htm",
         "parent": "https://www.ouc.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "院系设置",
@@ -17632,7 +17837,7 @@
   },
   "pku": {
     "checked": "2027-01-01",
-    "home": true,
+    "home": false,
     "links": [
       {
         "label": "夏令营",
@@ -17647,7 +17852,8 @@
         "url": "https://admission.pku.edu.cn/zsxx/bszs/bstjms/index.htm",
         "parent": "https://admission.pku.edu.cn/zsxx/bszs/index.htm",
         "checked": "2027-01-01",
-        "active": true
+        "active": true,
+        "failed": true
       },
       {
         "label": "招生简章",
@@ -17676,7 +17882,8 @@
         "url": "https://admission.pku.edu.cn/zsxx/sszs/index.htm",
         "parent": "https://www.pku.edu.cn/recruit.html",
         "checked": "2027-01-01",
-        "active": true
+        "active": true,
+        "failed": true
       },
       {
         "label": "推荐免试",
@@ -17684,7 +17891,8 @@
         "url": "https://admission.pku.edu.cn/zsxx/sszs/tjms/index.htm",
         "parent": "https://admission.pku.edu.cn/zsxx/sszs/index.htm",
         "checked": "2027-01-01",
-        "active": true
+        "active": true,
+        "failed": true
       },
       {
         "label": "招生简章",
@@ -17819,7 +18027,26 @@
         "label": "研究生院",
         "kind": "招生",
         "url": "https://graduate.pumc.edu.cn/",
-        "parent": "https://graduate.pumc.edu.cn/zsw/"
+        "parent": "https://graduate.pumc.edu.cn/zsw/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "研究生院",
+        "kind": "招生",
+        "url": "https://graduate.pumc.edu.cn/index.htm",
+        "parent": "https://graduate.pumc.edu.cn/"
+      },
+      {
+        "label": "研究生技术档案卷内目录",
+        "kind": "招生",
+        "url": "https://graduate.pumc.edu.cn/info/1052/1289.htm",
+        "parent": "https://graduate.pumc.edu.cn/"
+      },
+      {
+        "label": "研究生会",
+        "kind": "招生",
+        "url": "https://graduate.pumc.edu.cn/yzb/",
+        "parent": "https://graduate.pumc.edu.cn/"
       },
       {
         "label": "研究生招生",
@@ -17868,7 +18095,8 @@
         "label": "博士生报名入口",
         "kind": "招生",
         "url": "https://graduateyz.pumc.edu.cn/admission/accessSignup.do",
-        "parent": "https://graduate.pumc.edu.cn/zsw/"
+        "parent": "https://graduate.pumc.edu.cn/zsw/",
+        "failed": true
       },
       {
         "label": "研究生教育",
@@ -17914,7 +18142,8 @@
         "label": "研招导师风采",
         "kind": "招生",
         "url": "https://yzbss.pumc.edu.cn/basicinfo/tutorinfo/tutorlist",
-        "parent": "https://graduate.pumc.edu.cn/zsw/"
+        "parent": "https://graduate.pumc.edu.cn/zsw/",
+        "checked": "2027-01-01"
       }
     ]
   },
@@ -17987,7 +18216,7 @@
   },
   "ruc": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "数据工程与知识工程教育部重点实验室",
@@ -17999,7 +18228,7 @@
         "label": "研究生院",
         "kind": "招生",
         "url": "https://grs.ruc.edu.cn/",
-        "parent": "https://pgs.ruc.edu.cn/sszs.htm",
+        "parent": "https://pgs.ruc.edu.cn/",
         "checked": "2027-01-01"
       },
       {
@@ -18014,7 +18243,7 @@
         "kind": "招生",
         "label": "研招入口",
         "parent": "https://www.ruc.edu.cn/",
-        "failed": true
+        "checked": "2027-01-01"
       },
       {
         "label": "博士招生",
@@ -18038,14 +18267,14 @@
         "label": "推荐免试",
         "kind": "招生",
         "url": "https://pgs.ruc.edu.cn/gats/tjms.htm",
-        "parent": "https://pgs.ruc.edu.cn/sszs.htm",
+        "parent": "https://pgs.ruc.edu.cn/",
         "checked": "2027-01-01"
       },
       {
         "label": "研究生招生网",
         "kind": "招生",
         "url": "https://pgs.ruc.edu.cn/index.htm",
-        "parent": "https://pgs.ruc.edu.cn/sszs.htm",
+        "parent": "https://pgs.ruc.edu.cn/",
         "checked": "2027-01-01"
       },
       {
@@ -18061,31 +18290,44 @@
         "label": "推荐免试",
         "kind": "招生",
         "url": "https://pgs.ruc.edu.cn/sszs/tjms.htm",
-        "parent": "https://pgs.ruc.edu.cn/sszs.htm",
+        "parent": "https://pgs.ruc.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "招生制度",
         "kind": "招生",
         "url": "https://pgs.ruc.edu.cn/zcfg.htm",
         "parent": "https://grs.ruc.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "招生",
         "kind": "招生",
         "url": "https://rdzs.ruc.edu.cn/",
         "parent": "https://www.ruc.edu.cn/",
-        "failed": true
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "招生专业",
+        "kind": "招生",
+        "url": "https://rdzs.ruc.edu.cn/zsw/customNewsList.html?id=a7a2e0be42f34bbcb75fa65ef85a6837",
+        "parent": "https://rdzs.ruc.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "人才培养",
+        "kind": "招生",
+        "url": "https://rdzs.ruc.edu.cn/zsw/customNewsList.html?id=e7f04af0fcb84d3280e2f45b4e50d9db",
+        "parent": "https://rdzs.ruc.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "科研机构",
         "kind": "科研平台",
         "url": "https://www.ruc.edu.cn/keyanjigou.html",
         "parent": "https://www.ruc.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "师资队伍",
@@ -18098,7 +18340,7 @@
         "kind": "招生",
         "url": "https://www.ruc.edu.cn/yanjiushengpeiyang.html",
         "parent": "https://www.ruc.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       }
     ]
   },
@@ -18198,7 +18440,7 @@
   },
   "scnu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "科学研究",
@@ -18230,7 +18472,8 @@
         "label": "研究生院主页",
         "kind": "招生",
         "url": "https://yjsy.scnu.edu.cn/",
-        "parent": "https://www.scnu.edu.cn/a/20150907/14.html"
+        "parent": "https://www.scnu.edu.cn/a/20150907/14.html",
+        "failed": true
       },
       {
         "label": "研究生招生",
@@ -18243,7 +18486,8 @@
         "label": "硕士研究生近几年报名情况查询",
         "kind": "招生",
         "url": "https://yz.scnu.edu.cn/a/20200917/423.html",
-        "parent": "https://yz.scnu.edu.cn/tongzhigonggao/"
+        "parent": "https://yz.scnu.edu.cn/tongzhigonggao/",
+        "checked": "2027-01-01"
       },
       {
         "label": "通知公告",
@@ -18491,7 +18735,7 @@
   },
   "sdu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "山东省新一代半导体技术与系统重点实验室",
@@ -18596,8 +18840,7 @@
         "url": "https://www.grad.sdu.edu.cn/",
         "parent": "https://www.sdu.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "通知公告",
@@ -19052,7 +19295,8 @@
         "label": "博士",
         "kind": "招生",
         "url": "https://yanzhao.shanghaitech.edu.cn/cjwt_1113/list.htm",
-        "parent": "https://yanzhao.shanghaitech.edu.cn/"
+        "parent": "https://yanzhao.shanghaitech.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "硕士",
@@ -19065,13 +19309,15 @@
         "label": "通知公告",
         "kind": "招生",
         "url": "https://yanzhao.shanghaitech.edu.cn/tzgg_1621/list.htm",
-        "parent": "https://yanzhao.shanghaitech.edu.cn/zsjz_2421/list.htm"
+        "parent": "https://yanzhao.shanghaitech.edu.cn/zsjz_2421/list.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "通知公告",
         "kind": "招生",
         "url": "https://yanzhao.shanghaitech.edu.cn/tzgg_1622/list.htm",
-        "parent": "https://yanzhao.shanghaitech.edu.cn/zsjz_2421/list.htm"
+        "parent": "https://yanzhao.shanghaitech.edu.cn/zsjz_2421/list.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "招生简章",
@@ -19112,7 +19358,7 @@
   },
   "shcmusic": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "教师名录",
@@ -19145,13 +19391,15 @@
         "label": "研究生科研",
         "kind": "招生",
         "url": "https://yjsb.shcmusic.edu.cn/155/list.htm",
-        "parent": "https://yjsb.shcmusic.edu.cn/2675/list.htm"
+        "parent": "https://yjsb.shcmusic.edu.cn/2675/list.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生教育研讨会",
         "kind": "招生",
         "url": "https://yjsb.shcmusic.edu.cn/214/list.htm",
-        "parent": "https://yjsb.shcmusic.edu.cn/2675/list.htm"
+        "parent": "https://yjsb.shcmusic.edu.cn/2675/list.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生",
@@ -19180,20 +19428,20 @@
         "url": "https://yjsb.shcmusic.edu.cn/2675/list.htm",
         "parent": "https://www.shcmusic.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "研究生质量监控动态",
         "kind": "招生",
         "url": "https://yjsb.shcmusic.edu.cn/2694/list.htm",
-        "parent": "https://yjsb.shcmusic.edu.cn/2675/list.htm"
+        "parent": "https://yjsb.shcmusic.edu.cn/2675/list.htm",
+        "checked": "2027-01-01"
       }
     ]
   },
   "shisu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生培养",
@@ -19206,7 +19454,8 @@
         "label": "研究生院一行赴上海财经大学调研交流",
         "kind": "招生",
         "url": "https://graduate.shisu.edu.cn/06/05/c8678a198149/page.htm",
-        "parent": "https://graduate.shisu.edu.cn/"
+        "parent": "https://graduate.shisu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "通知公告",
@@ -19218,7 +19467,8 @@
         "label": "招生政策",
         "kind": "招生",
         "url": "https://graduate.shisu.edu.cn/8874/list.htm",
-        "parent": "https://graduate.shisu.edu.cn/"
+        "parent": "https://graduate.shisu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "师资队伍",
@@ -19298,7 +19548,8 @@
         "label": "硕博连读",
         "kind": "招生",
         "url": "https://yz.shisu.edu.cn/8902/list.htm",
-        "parent": "https://yz.shisu.edu.cn/"
+        "parent": "https://yz.shisu.edu.cn/",
+        "checked": "2027-01-01"
       }
     ]
   },
@@ -20314,7 +20565,7 @@
   },
   "snnu": {
     "checked": "2027-01-01",
-    "home": true,
+    "home": false,
     "links": [
       {
         "label": "研究生教育",
@@ -20587,7 +20838,7 @@
   },
   "sustech": {
     "checked": "2027-01-01",
-    "home": true,
+    "home": false,
     "links": [
       {
         "label": "研究生教学",
@@ -20808,7 +21059,7 @@
   },
   "swpu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -20932,13 +21183,15 @@
         "label": "招生办公室",
         "kind": "招生",
         "url": "https://yjsyygb.swu.edu.cn/bmjs/ryfg/zsbgs.htm",
-        "parent": "https://yjsyygb.swu.edu.cn/"
+        "parent": "https://yjsyygb.swu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生院新",
         "kind": "招生",
         "url": "https://yjsyygb.swu.edu.cn/index.htm",
-        "parent": "https://yjsyygb.swu.edu.cn/"
+        "parent": "https://yjsyygb.swu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "通知公告",
@@ -21073,7 +21326,8 @@
         "url": "https://yz.swu.edu.cn/zsxx/sszs/tzgg.htm",
         "parent": "https://yz.swu.edu.cn/zsxx/xly_tm/tmtz.htm",
         "checked": "2027-01-01",
-        "active": true
+        "active": true,
+        "failed": false
       },
       {
         "label": "招生信息",
@@ -21239,7 +21493,7 @@
   },
   "sxu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "师资队伍",
@@ -21265,13 +21519,15 @@
         "label": "博士学科",
         "kind": "招生",
         "url": "https://xkjsbgs.sxu.edu.cn/xkgk/bsdxk/index.htm",
-        "parent": "https://www.sxu.edu.cn/zty/kxyj/index.html"
+        "parent": "https://www.sxu.edu.cn/zty/kxyj/index.html",
+        "checked": "2027-01-01"
       },
       {
         "label": "硕士学科",
         "kind": "招生",
         "url": "https://xkjsbgs.sxu.edu.cn/xkgk/ssdxk/index.htm",
-        "parent": "https://www.sxu.edu.cn/zty/kxyj/index.html"
+        "parent": "https://www.sxu.edu.cn/zty/kxyj/index.html",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生奖助贷",
@@ -21286,8 +21542,7 @@
         "url": "https://yjszsw.sxu.edu.cn/",
         "parent": "https://www.sxu.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "博士招生",
@@ -21302,8 +21557,7 @@
         "url": "https://yjszsw.sxu.edu.cn/sszs/index.htm",
         "parent": "https://yjszsw.sxu.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "招生宣讲",
@@ -21316,7 +21570,7 @@
   },
   "sysu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生培养",
@@ -21506,7 +21760,7 @@
   },
   "tiangong": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "先进分离膜材料全国重点实验室",
@@ -21593,7 +21847,7 @@
   },
   "tju": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -21710,8 +21964,7 @@
         "url": "https://yzb.tju.edu.cn/zsxx/bszs.htm",
         "parent": "https://yzb.tju.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "硕士招生",
@@ -21724,7 +21977,7 @@
   },
   "tjutcm": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "科研机构",
@@ -21737,7 +21990,8 @@
         "label": "科研平台",
         "kind": "科研平台",
         "url": "https://www.tjutcm.edu.cn/zzjg/kypt.htm",
-        "parent": "https://www.tjutcm.edu.cn/"
+        "parent": "https://www.tjutcm.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生教学",
@@ -22020,7 +22274,7 @@
   },
   "tyut": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -22134,7 +22388,7 @@
   },
   "uestc": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -22202,8 +22456,7 @@
         "url": "https://yz.uestc.edu.cn/bszs/tzgg.htm",
         "parent": "https://yz.uestc.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "博士招生",
@@ -22237,7 +22490,8 @@
         "label": "硕士生参考书",
         "kind": "招生",
         "url": "https://yz.uestc.edu.cn/xxcx/cksm/ssscks.htm",
-        "parent": "https://yz.uestc.edu.cn/xxcx/sslnfsfsx.htm"
+        "parent": "https://yz.uestc.edu.cn/xxcx/sslnfsfsx.htm",
+        "checked": "2027-01-01"
       },
       {
         "label": "硕士历年复试分数线",
@@ -22276,7 +22530,7 @@
   },
   "upc": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生院",
@@ -22290,6 +22544,41 @@
         "kind": "师资",
         "url": "https://gs.upc.edu.cn/dsdw/list.htm",
         "parent": "https://gs.upc.edu.cn/"
+      },
+      {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://gs.upc.edu.cn/tzgg_14665/list.htm",
+        "parent": "https://gs.upc.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://gs.upc.edu.cn/tzgg_14666/list.htm",
+        "parent": "https://gs.upc.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://gs.upc.edu.cn/tzgg_14667/list.htm",
+        "parent": "https://gs.upc.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://gs.upc.edu.cn/tzgg_14668/list.htm",
+        "parent": "https://gs.upc.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://gs.upc.edu.cn/tzgg/list.htm",
+        "parent": "https://gs.upc.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "科研平台",
@@ -22350,14 +22639,13 @@
         "url": "https://yz.upc.edu.cn/sszs/list.htm",
         "parent": "https://yz.upc.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       }
     ]
   },
   "ustb": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生培养",
@@ -22370,7 +22658,8 @@
         "label": "研究生规划教材建设出版及讲义送印结题流程",
         "kind": "招生",
         "url": "https://gs.ustb.edu.cn/index.php/cms/item-view-id-3794.shtml",
-        "parent": "https://gs.ustb.edu.cn/"
+        "parent": "https://gs.ustb.edu.cn/",
+        "failed": true
       },
       {
         "label": "研究生电子可信成绩单验证-测试用",
@@ -22537,7 +22826,7 @@
   },
   "whu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生教育",
@@ -22662,7 +22951,7 @@
   },
   "xjtu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生院",
@@ -22714,7 +23003,30 @@
         "label": "研究生教育",
         "kind": "招生",
         "url": "https://medgs.xjtu.edu.cn/",
-        "parent": "https://yxbpyc.xjtu.edu.cn/"
+        "parent": "https://yxbpyc.xjtu.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "招生",
+        "kind": "招生",
+        "url": "https://medgs.xjtu.edu.cn/zlxz/zs.htm",
+        "parent": "https://medgs.xjtu.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "博士招生",
+        "kind": "招生",
+        "url": "https://medgs.xjtu.edu.cn/zs/bszs.htm",
+        "parent": "https://medgs.xjtu.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "招生",
+        "kind": "招生",
+        "url": "https://medgs.xjtu.edu.cn/zs/sszs.htm",
+        "parent": "https://medgs.xjtu.edu.cn/",
+        "checked": "2027-01-01",
+        "active": true
       },
       {
         "label": "招生网",
@@ -22740,7 +23052,7 @@
         "kind": "招生",
         "url": "https://www.xjtu.edu.cn/rcpy/yjsjy.htm",
         "parent": "https://www.xjtu.edu.cn/",
-        "checked": "2027-01-01"
+        "failed": true
       },
       {
         "label": "师资介绍",
@@ -22759,7 +23071,22 @@
         "label": "研究生规章",
         "kind": "招生",
         "url": "https://yxbpyc.xjtu.edu.cn/gzzd1/yjsgz.htm",
-        "parent": "https://yxbpyc.xjtu.edu.cn/"
+        "parent": "https://yxbpyc.xjtu.edu.cn/",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "硕士入学考试参考书",
+        "kind": "招生",
+        "url": "https://yxbpyc.xjtu.edu.cn/info/1111/1474.htm",
+        "parent": "https://yxbpyc.xjtu.edu.cn/gzzd1/yjsgz.htm",
+        "checked": "2027-01-01"
+      },
+      {
+        "label": "研究生指导教师任职资格及招生资格遴选审核实施细则",
+        "kind": "招生",
+        "url": "https://yxbpyc.xjtu.edu.cn/info/1111/1872.htm",
+        "parent": "https://yxbpyc.xjtu.edu.cn/gzzd1/yjsgz.htm",
+        "checked": "2027-01-01"
       },
       {
         "url": "https://yz.xjtu.edu.cn/",
@@ -22827,7 +23154,7 @@
         "parent": "https://yz.xjtu.edu.cn/",
         "checked": "2027-01-01",
         "active": true,
-        "failed": true
+        "failed": false
       },
       {
         "label": "招生动态",
@@ -22836,7 +23163,7 @@
         "parent": "https://yz.xjtu.edu.cn/",
         "checked": "2027-01-01",
         "active": true,
-        "failed": true
+        "failed": false
       },
       {
         "label": "招生统计",
@@ -22971,7 +23298,7 @@
   },
   "xmu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "博士生",
@@ -23015,7 +23342,8 @@
         "label": "人才培养",
         "kind": "招生",
         "url": "https://gs.xmu.edu.cn/rcpy.htm",
-        "parent": "https://gs.xmu.edu.cn/"
+        "parent": "https://gs.xmu.edu.cn/",
+        "failed": true
       },
       {
         "label": "导师队伍",
@@ -23418,7 +23746,7 @@
   },
   "zzu": {
     "checked": "2027-01-01",
-    "home": false,
+    "home": true,
     "links": [
       {
         "label": "研究生招生",
@@ -23428,40 +23756,11 @@
         "checked": "2027-01-01"
       },
       {
-        "label": "研究生院党支部赴红旗渠开展主题党日活动",
-        "kind": "招生",
-        "url": "https://gs.zzu.edu.cn/info/1072/13775.htm",
-        "parent": "https://gs.zzu.edu.cn/"
-      },
-      {
-        "label": "研究生院党支部召开党员大会",
-        "kind": "招生",
-        "url": "https://gs.zzu.edu.cn/info/1072/13796.htm",
-        "parent": "https://gs.zzu.edu.cn/"
-      },
-      {
-        "label": "研究生院党支部参观“廉花郑放·翰墨清心”...",
-        "kind": "招生",
-        "url": "https://gs.zzu.edu.cn/info/1072/13825.htm",
-        "parent": "https://gs.zzu.edu.cn/"
-      },
-      {
-        "label": "研究生院党支部赴洛阳开展主题党日活动",
-        "kind": "招生",
-        "url": "https://gs.zzu.edu.cn/info/1072/13918.htm",
-        "parent": "https://gs.zzu.edu.cn/"
-      },
-      {
-        "label": "研究生院党支部召开党员大会",
-        "kind": "招生",
-        "url": "https://gs.zzu.edu.cn/info/1072/13937.htm",
-        "parent": "https://gs.zzu.edu.cn/"
-      },
-      {
         "label": "研究生复试考生政审表",
         "kind": "招生",
         "url": "https://gs.zzu.edu.cn/info/1075/4707.htm",
-        "parent": "https://gs.zzu.edu.cn/"
+        "parent": "https://gs.zzu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研究生教育支撑平台",
@@ -23502,8 +23801,7 @@
         "url": "https://yz.zzu.edu.cn/",
         "parent": "https://gs.zzu.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
       },
       {
         "label": "研究生招生信息网",
@@ -23511,8 +23809,13 @@
         "url": "https://yz.zzu.edu.cn/index.htm",
         "parent": "https://yz.zzu.edu.cn/",
         "checked": "2027-01-01",
-        "active": true,
-        "failed": true
+        "active": true
+      },
+      {
+        "label": "通知公告",
+        "kind": "招生",
+        "url": "https://yz.zzu.edu.cn/lmy.jsp?urltype=tree.TreeTempUrl&wbtreeid=1070",
+        "parent": "https://yz.zzu.edu.cn/"
       },
       {
         "label": "硕士招生",
@@ -23525,7 +23828,8 @@
         "label": "博士招生",
         "kind": "招生",
         "url": "https://yz.zzu.edu.cn/lmy.jsp?urltype=tree.TreeTempUrl&wbtreeid=1093",
-        "parent": "https://yz.zzu.edu.cn/"
+        "parent": "https://yz.zzu.edu.cn/",
+        "checked": "2027-01-01"
       },
       {
         "label": "研招宣传团",
