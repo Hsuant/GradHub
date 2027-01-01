@@ -6,6 +6,7 @@ import { classify, labProfile, listNotices, listTeachers, profileResearch, readD
 import { SiteReader } from './http.ts'
 import { extractFeed, pooled, researchers, withinOrg, type Discovery } from './discovery.ts'
 import { mergeManual, validDate, type Manual } from '../src/domain/manual.ts'
+import { sanitizeSnapshot } from './validate.ts'
 
 const file = 'src/data/snapshot.json'
 const snapshot: Snapshot = JSON.parse(await readFile(file, 'utf8'))
@@ -187,6 +188,10 @@ for (const [url, state] of Object.entries(snapshot.sources)) {
 }
 snapshot.sources = Object.fromEntries(Object.entries(snapshot.sources).sort())
 snapshot.intros = Object.fromEntries(Object.entries(snapshot.intros).sort())
+const checked = sanitizeSnapshot(snapshot)
+snapshot.notices = checked.notices
+snapshot.teachers = checked.teachers
+for (const item of checked.rejected) console.warn('已隔离无效记录', item)
 await writeFile(file + '.tmp', JSON.stringify(snapshot, null, 2) + '\n')
 await rename(file + '.tmp', file)
 console.log('公告', snapshot.notices.length, '教师', snapshot.teachers.length, '错误', failures)

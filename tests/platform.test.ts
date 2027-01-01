@@ -24,18 +24,22 @@ test('机构、院系、研究方向的组合检索', () => {
 
 test('数据归属、链接、日期、重复记录与榜单一致性', () => {
   for (const n of [...platform.notices, ...platform.teachers]) {
-    assert.ok(Object.hasOwn(units, n.unit))
-    assert.equal(new URL(n.url).protocol, 'https:')
+    const ref = `${n.unit} ${n.url}`
+    assert.ok(Object.hasOwn(units, n.unit), `未知单位：${ref}`)
+    assert.equal(new URL(n.url).protocol, 'https:', `必须使用 HTTPS：${ref}`)
   }
   for (const t of platform.teachers) {
-    assert.doesNotMatch(t.name + t.role + t.research, /邮箱|电子邮件|联系方式|@|\d{8}|联系电话/)
+    assert.doesNotMatch(t.name + t.role + t.research, /邮箱|电子邮件|联系方式|@|\d{8}|联系电话/,
+      `教师资料包含联系方式：${t.unit}/${t.name} ${t.url}`)
   }
   for (const n of platform.notices) {
-    assert.equal(new Date(n.published).toISOString().slice(0, 10), n.published)
-    if (n.deadline) assert.ok(n.deadline >= (n.start || n.published))
+    assert.equal(new Date(n.published).toISOString().slice(0, 10), n.published,
+      `发布日期不是有效日历日期：${n.unit}/${n.title} = ${n.published}`)
+    if (n.deadline) assert.ok(n.deadline >= (n.start || n.published),
+      `截止时间早于开始或发布日期：${n.unit}/${n.title} ${n.deadline} < ${n.start || n.published}`)
   }
-  assert.equal(new Set(platform.notices.map(n => n.url)).size, platform.notices.length)
-  assert.equal(new Set(platform.teachers.map(t => [t.unit, t.url, t.name].join('/'))).size, platform.teachers.length)
+  assert.equal(new Set(platform.notices.map(n => n.url)).size, platform.notices.length, '整合后的公告存在重复 URL')
+  assert.equal(new Set(platform.teachers.map(t => [t.unit, t.url, t.name].join('/'))).size, platform.teachers.length, '整合后的教师存在重复记录')
   for (const metric of ['notices', 'teachers'] as const) {
     const rows = platform.rank(metric)
     assert.equal(rows.reduce((sum, row) => sum + row[metric], 0), platform[metric].length)
