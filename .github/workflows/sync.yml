@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: gradhub-sync
+  group: gradhub-data-write
   cancel-in-progress: false
 
 jobs:
@@ -17,24 +17,30 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.event.repository.default_branch }}
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: npm
       - run: npm ci
       - name: 每天发现官网栏目
+        id: discovery
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 0 * * *'
         run: npm run discover
       - name: 采集各站点
         id: crawl
         continue-on-error: true
         run: npm run sync
-      - run: npm test
-      - run: npm run build
+      - name: 运行离线测试
+        id: test
+        run: npm test
+      - name: 构建生产站点
+        id: build
+        run: npm run build
       - name: 仅更新已验证的数据快照
+        id: commit
         run: |
           git add src/data/snapshot.json src/data/network.json
           if ! git diff --cached --quiet; then
@@ -43,6 +49,23 @@ jobs:
             git commit -m "data: refresh official sources"
             git push
           fi
+      - name: 生成采集报表
+        if: always()
+        env:
+          DISCOVERY_OUTCOME: ${{ steps.discovery.outcome }}
+          CRAWL_OUTCOME: ${{ steps.crawl.outcome }}
+          TEST_OUTCOME: ${{ steps.test.outcome }}
+          BUILD_OUTCOME: ${{ steps.build.outcome }}
+          COMMIT_OUTCOME: ${{ steps.commit.outcome }}
+        run: npm run report
+      - name: 上传采集报表
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gradhub-sync-report-${{ github.run_number }}-${{ github.run_attempt }}
+          path: reports/
+          if-no-files-found: error
+          retention-days: 30
       - name: 报告部分采集失败
         if: steps.crawl.outcome == 'failure'
         run: exit 1
