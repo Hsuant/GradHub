@@ -95,7 +95,7 @@ test('快照落盘前隔离无效公告与含联系方式的教师记录', () =>
   assert.equal(result.rejected.length, 2)
 })
 
-test('原文提取函数只接受 POST 与官方 HTTPS 地址', async () => {
+test('原文提取函数校验请求并从官方 HTTPS 页面生成草稿', async t => {
   async function call(method: string, body?: unknown) {
     let status = 0
     let payload: unknown
@@ -108,8 +108,20 @@ test('原文提取函数只接受 POST 与官方 HTTPS 地址', async () => {
     return { status, payload }
   }
   assert.equal((await call('GET')).status, 405)
+  assert.deepEqual(await call('POST', {}), { status: 422, payload: { error: '请填写官方原文链接' } })
   assert.deepEqual(await call('POST', { url: 'http://www.pku.edu.cn/a.htm' }), {
     status: 422, payload: { error: '仅支持高校、研究所或实验室的官方 HTTPS 原文' },
   })
   assert.equal((await call('POST', '{bad json')).status, 422)
+
+  const url = 'https://www.pku.edu.cn/a.htm'
+  const title = '某大学2027年优秀大学生冬令营报名通知'
+  t.mock.method(globalThis, 'fetch', async (input: string) => {
+    if (input === 'https://www.pku.edu.cn/robots.txt') return new Response('User-agent: *\nAllow: /')
+    assert.equal(input, url)
+    return new Response(`<title>${title}</title><p>发布日期：2026-12-14</p>`)
+  })
+  assert.deepEqual(await call('POST', { url }), {
+    status: 200, payload: { title, published: '2026-12-14', category: '冬令营', sourceUrl: url },
+  })
 })

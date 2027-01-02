@@ -30,8 +30,8 @@ jobs:
         run: npm run import:issue
       - name: 运行离线测试
         run: npm test
-      - name: 构建生产站点
-        run: npm run build
+      - name: 构建静态备用站点
+        run: npm run build -- --mode static
       - name: 提交人工资料
         run: |
           git add src/data/manual.json

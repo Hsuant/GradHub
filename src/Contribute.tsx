@@ -6,6 +6,7 @@ import { confirmation, labels, submissionChange, submissionMarkdown, type Submis
 
 const empty: Manual = { notices: [], teachers: [], intros: {}, sources: [], withdraw: [] }
 const repository = import.meta.env.VITE_GITHUB_REPO || 'Hsuant/GradHub'
+const staticSite = import.meta.env.MODE === 'static'
 const orderedUnits = [...unitIds].sort((a, b) =>
   schools[units[a].school].name.localeCompare(schools[units[b].school].name, 'zh-CN') || units[a].name.localeCompare(units[b].name, 'zh-CN'))
 
@@ -94,6 +95,7 @@ export default function Contribute() {
       const response = await fetch('/api/extract', {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url: fields.url.trim() }),
       })
+      if (!response.headers.get('content-type')?.includes('application/json')) throw Error('原文读取服务暂时不可用')
       const data = await response.json() as { title?: string; published?: string; deadline?: string; category?: Category; sourceUrl?: string; error?: string }
       if (!response.ok) throw Error(data.error || '原文读取失败')
       setFields(old => ({
@@ -132,9 +134,9 @@ export default function Contribute() {
         {kind === 'notice' ? <>
           <label>{labels.noticeUrl}
             <span className="url-row"><input value={fields.url} onChange={e => set('url', e.target.value)} placeholder="https://…edu.cn/…"/>
-              <button type="button" onClick={inspect} disabled={loading}>{loading ? <LoaderCircle className="spin" size={16}/> : <Sparkles size={16}/>}读取原文</button></span>
+              {!staticSite && <button type="button" onClick={inspect} disabled={loading}>{loading ? <LoaderCircle className="spin" size={16}/> : <Sparkles size={16}/>}读取原文</button>}</span>
           </label>
-          <label>{labels.noticeTitle}<input value={fields.title} onChange={e => set('title', e.target.value)} placeholder="可从原文自动提取，也可手动填写"/></label>
+          <label>{labels.noticeTitle}<input value={fields.title} onChange={e => set('title', e.target.value)} placeholder={staticSite ? '请填写官方公告标题' : '可从原文自动提取，也可手动填写'}/></label>
           <div className="intake-pair">
             <label>{labels.category}<select value={fields.category} onChange={e => set('category', e.target.value)}><option value="">请选择</option>{categories.map(c => <option key={c}>{c}</option>)}</select></label>
             <label>{labels.published}<input value={fields.published} onChange={e => set('published', e.target.value)} placeholder="2027-01-01"/></label>
@@ -163,7 +165,7 @@ export default function Contribute() {
     </section>
     <aside className="intake-guide">
       <section className="panel"><h2>如何入库</h2>
-        <ol><li><b>填写或提取</b><span>在 Vercel 部署环境，可先读取官方原文自动预填。</span></li>
+        <ol><li>{staticSite ? <><b>手动填写</b><span>请对照官方原文填写资料，静态备用站不支持自动提取。</span></> : <><b>填写或提取</b><span>在 Vercel 部署环境，可先读取官方原文自动预填。</span></>}</li>
           <li><b>核对后提交</b><span>点击后生成预填的 GitHub Issue，原始页面与人工判断都留痕。</span></li>
           <li><b>审核并入库</b><span>维护者确认无误后添加 <code>data-approved</code> 标签；Actions 校验、测试、构建后写入 <code>manual.json</code>。</span></li></ol>
       </section>

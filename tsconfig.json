@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
     "target": "ES2024", "module": "ESNext", "moduleResolution": "bundler",
-    "allowImportingTsExtensions": true, "resolveJsonModule": true,
+    "rewriteRelativeImportExtensions": true, "resolveJsonModule": true,
     "strict": true, "noEmit": true, "erasableSyntaxOnly": true,
     "noUnusedLocals": true, "noUnusedParameters": true, "skipLibCheck": true,
     "jsx": "react-jsx", "types": ["node", "vite/client"]

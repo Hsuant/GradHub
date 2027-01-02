@@ -37,9 +37,9 @@ jobs:
       - name: 运行离线测试
         id: test
         run: npm test
-      - name: 构建生产站点
+      - name: 构建静态备用站点
         id: build
-        run: npm run build
+        run: npm run build -- --mode static
       - name: 仅更新已验证的数据快照
         id: commit
         run: |

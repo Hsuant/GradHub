@@ -303,26 +303,20 @@ npm run update -- update.json
 
 ## 部署与域名
 
-### 推荐域名
+正式站点 [gradhub.devnest.top](https://gradhub.devnest.top) 使用 Vercel 的 `main` 分支。`page` 仅保留可独立托管的静态副本。
 
-| 项目 | 内容 |
-| --- | --- |
-| 根域名 | `devnest.top` |
-| 推荐子域名 | `gradhub` |
-| 完整地址 | `https://gradhub.devnest.top` |
-
-`gradhub` 与项目名称一致，简短易记，也延续了 `devnest.top` 的开发者社区气质。顶部视觉图使用该地址作为**拟部署地址**。当前仅提供源码，域名解析与线上部署尚未启用。
-
-### GitHub Pages（`page` 分支）
+### 静态备用站点（`page` 分支）
 
 - [sync.yml](.github/workflows/sync.yml) 与 [manual-intake.yml](.github/workflows/manual-intake.yml) 在测试、构建及数据提交成功后，会把 `dist/` 发布到 `page` 分支；任务失败时不会覆盖线上页面。
 - `page` 分支是构建产物分支，每次发布由工作流整目录替换，请勿在其中直接开发或手工合并。
-- 在仓库 **Settings → Pages → Build and deployment** 选择 **Deploy from a branch**，分支选 `page`，目录选 `/ (root)`，保存后站点地址为 `https://<用户名>.github.io/<仓库名>/`；绑定自定义域名后使用自定义地址。
+- Vite 会将 [public/vercel.json](public/vercel.json) 复制到 `dist/` 根目录。发布后，Vercel 会跳过 `page` 分支的自动部署，避免对缺少 `package-lock.json` 的静态产物执行 `npm ci`。
+- 本地执行 `npm run build -- --mode static` 即可生成备用版。需要启用时，将 `page` 根目录或本地 `dist/` 作为静态站点目录，无需再次安装依赖或编译。
+- 如果需要 GitHub Pages 自动上线，应使用 GitHub Actions 直接部署构建产物。当前工作流使用 `GITHUB_TOKEN` 推送 `page`，[不会触发 Pages 分支构建](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
 - Vite 以相对路径输出资源（`base: './'`），项目子路径与自定义域名均可正确加载脚本、样式和图标；站点使用哈希路由，无需额外的 404 回退页。
 - 自动同步默认关闭时，计划任务不会采集或发布页面；`workflow_dispatch` 手动运行仍会执行并发布。人工资料导入完成后也会更新 `page` 分支，两个工作流共用并发组，发布不会互相覆盖。
-- GitHub Pages 只提供静态站点，不包含 Vercel 的 `/api/extract` 函数；「数据共建」的手动填写、复制与 Issue 提交仍可使用，需要自动读取官网原文时请使用 Vercel 部署或本地命令行。
+- 备用版隐藏「读取原文」，保留手动填写、复制与 Issue 提交。自动提取可使用正式站点或本地命令行。
 
-### Vercel
+### Vercel 生产站点（`main` 分支）
 
 - 配置文件：[vercel.json](vercel.json)，已声明 Vite 框架、依赖安装、构建命令与输出目录
 - 框架：Vite 前端；`api/extract.ts` 自动成为 Vercel Node.js Function
@@ -330,6 +324,8 @@ npm run update -- update.json
 - 构建命令：`npm run build`
 - 输出目录：`dist`
 - 路由：页面使用哈希路由；仅“读取原文”调用同源 `/api/extract`，不需要数据库或浏览器端密钥
+
+在 Vercel 项目的 Production 环境中将跟踪分支设为 `main`。部署后访问 `GET /api/extract` 应返回 405，发送空 JSON 对象 `POST /api/extract` 应返回 422。函数编译依赖 [tsconfig.json](tsconfig.json) 中的 `rewriteRelativeImportExtensions`，它将源代码中的相对 `.ts` 导入改写为部署产物中的 `.js` 路径。
 
 Fork 后若仓库不再是 `Hsuant/GradHub`，在 Vercel 设置环境变量 `VITE_GITHUB_REPO=<owner>/<repo>`，或在本地 `.env` 中覆盖。GitHub Issue 导入依赖仓库自带的 Actions，不依赖 Vercel。
 
